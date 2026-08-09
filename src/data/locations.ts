@@ -30,7 +30,7 @@ const locations: LocationData[] = [
     stateSlug: 'custom-packaging-australia',
     headline: 'Custom Packaging Solutions Across Australia',
     metaTitle: 'Custom Packaging Australia | Wholesale Boxes',
-    metaDescription: 'Premium custom packaging delivered Australia-wide. Free design service, wholesale pricing, fast turnaround. Order custom boxes, mailers & more from ZEE Custom Boxes AU.',
+    metaDescription: 'Premium custom packaging delivered Australia-wide. Free design service, wholesale pricing, fast turnaround on custom boxes, mailers and more.',
     intro: 'ZEE Custom Boxes AU delivers premium custom packaging to businesses right across Australia — from Sydney and Melbourne to Perth, Darwin, and every regional centre in between. Whether you are a sole trader launching your first product or a national retail chain scaling your packaging supply, we bring the same commitment to quality, speed, and honest pricing to every order.',
     intro2: 'Australian businesses trust us to protect their products and elevate their brand on the shelf. Our Australia-wide delivery network ensures your custom boxes, mailer packaging, food-safe cartons, and luxury gift boxes arrive on time, in perfect condition, wherever your warehouse or fulfilment centre is located.',
     industries: [

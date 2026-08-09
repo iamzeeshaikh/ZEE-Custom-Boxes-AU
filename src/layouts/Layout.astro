@@ -34,7 +34,16 @@ const {
 } = Astro.props;
 
 const canonicalUrl = canonical || Astro.url.href;
-const fullTitle = title.toLowerCase().includes(SITE.name.toLowerCase()) ? title : `${title} | ${SITE.name}`;
+// Google truncates around 65 characters. Past that the brand suffix costs us the
+// tail of the title, which is the part that differentiates the result — so it is
+// only kept when it fits.
+const TITLE_BUDGET = 65;
+const BRAND_SUFFIX = ` | ${SITE.name}`;
+const withBrand = title.toLowerCase().includes(SITE.name.toLowerCase()) ? title : `${title}${BRAND_SUFFIX}`;
+const fullTitle =
+  withBrand.length > TITLE_BUDGET && withBrand.endsWith(BRAND_SUFFIX)
+    ? withBrand.slice(0, -BRAND_SUFFIX.length)
+    : withBrand;
 const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
 ---
 

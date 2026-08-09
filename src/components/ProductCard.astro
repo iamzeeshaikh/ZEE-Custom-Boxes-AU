@@ -12,9 +12,15 @@ interface Props {
     metaDescription?: string;
   };
   eager?: boolean;
+  /**
+   * Heading level for the card title. Defaults to h3, which is right when the
+   * grid sits under an h2 section heading. Category pages put the grid directly
+   * under the page h1, so they pass "h2" to avoid skipping a level.
+   */
+  headingLevel?: 'h2' | 'h3';
 }
 
-const { product, eager = false } = Astro.props;
+const { product, eager = false, headingLevel: Heading = 'h3' } = Astro.props;
 
 function stripHtml(html: string): string {
   return html.replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
@@ -53,7 +59,7 @@ const excerpt = stripHtml(product.shortDescription || product.metaDescription ||
           {product.primaryCategory}
         </a>
       )}
-      <h3 class="product-card-title">{product.name}</h3>
+      <Heading class="product-card-title">{product.name}</Heading>
       {excerpt && <p class="product-card-excerpt">{excerpt}…</p>}
       <div class="product-card-footer">
         <span class="product-card-quote">Request a Quote</span>

@@ -141,7 +141,7 @@ const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
         <div class="grid-4">
           {catProducts.map((product, i) => (
             <div class="reveal" style={`animation-delay: ${(i % 8) * 0.05}s`}>
-              <ProductCard product={product} eager={i < 8} />
+              <ProductCard product={product} eager={i < 8} headingLevel="h2" />
             </div>
           ))}
         </div>
