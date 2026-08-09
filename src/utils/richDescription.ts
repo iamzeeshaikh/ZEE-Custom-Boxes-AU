@@ -956,8 +956,16 @@ export function buildRichDescription(
   const catLink  = `<a href="${catUrl}" class="desc-link">${primaryCat || 'Custom Packaging'}</a>`;
   const rel0     = related[0];
   const rel1     = related[1];
-  const rel0Name = rel0 ? rel0.name.replace(/^Order\s+/i, '').trim() : '';
-  const rel1Name = rel1 ? rel1.name.replace(/^Order\s+/i, '').trim() : '';
+  // Several product names are two words ("Medicine Packaging"), below the 3-8
+  // word anchor rule, so qualify short ones before they become anchor text.
+  const relName = (n: string) => {
+    const clean = n.replace(/^Order\s+/i, '').trim();
+    return clean.split(/\s+/).length < 3 && !/^custom/i.test(clean)
+      ? `custom ${clean.toLowerCase()}`
+      : clean;
+  };
+  const rel0Name = rel0 ? relName(rel0.name) : '';
+  const rel1Name = rel1 ? relName(rel1.name) : '';
   const rel0Link = rel0 ? `<a href="/product/${rel0.slug}" class="desc-link">${rel0Name}</a>` : '';
   const rel1Link = rel1 ? `<a href="/product/${rel1.slug}" class="desc-link">${rel1Name}</a>` : '';
 

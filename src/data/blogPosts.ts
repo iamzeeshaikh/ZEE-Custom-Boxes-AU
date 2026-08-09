@@ -149,7 +149,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Printing and finish differences",
-        body: `<p>The base colour changes how artwork reproduces. On white, colours are bright and true, ideal for full-colour designs and photography. On kraft, colours take on a warmer, muted tone that suits earthy palettes and single-colour or line artwork rather than vivid gradients. Both accept premium finishes, so neither locks you out of foil or embossing — a topic we expand in our ${post("packaging-finishes-foil-emboss-and-spot-uv", "finishes guide")}.</p> <p>If exact colour matching matters to your brand — a specific red or blue that must look identical across every run — spot-colour printing on white gives the most reliable result. On kraft, plan for the warmer base to shift colours, and lean into palettes that work with that natural tone rather than against it.</p>`,
+        body: `<p>The base colour changes how artwork reproduces. On white, colours are bright and true, ideal for full-colour designs and photography. On kraft, colours take on a warmer, muted tone that suits earthy palettes and single-colour or line artwork rather than vivid gradients. Both accept premium finishes, so neither locks you out of foil or embossing — a topic we expand in our ${post("packaging-finishes-foil-emboss-and-spot-uv", "guide to packaging finishes")}.</p> <p>If exact colour matching matters to your brand — a specific red or blue that must look identical across every run — spot-colour printing on white gives the most reliable result. On kraft, plan for the warmer base to shift colours, and lean into palettes that work with that natural tone rather than against it.</p>`,
       },
       {
         heading: "How to decide",
@@ -283,7 +283,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Start with the material",
-        body: `<p>The biggest footprint decision is the board itself. Recycled-content and ${cat("custom-kraft-boxes-packaging", "kraft board")} reduce virgin fibre use while giving a natural, honest look that reads as considered rather than cheap. Choosing a recyclable base is the single most effective sustainability move most brands can make.</p> <p>It is worth checking that any recycled claim is backed by a credible certification, since shoppers and regulators are increasingly sceptical of vague green messaging. Being specific about what a pack is made from and how to dispose of it is more persuasive than a generic eco badge.</p>`,
+        body: `<p>The biggest footprint decision is the board itself. Recycled-content and ${cat("custom-kraft-boxes-packaging", "custom kraft board boxes")} reduce virgin fibre use while giving a natural, honest look that reads as considered rather than cheap. Choosing a recyclable base is the single most effective sustainability move most brands can make.</p> <p>It is worth checking that any recycled claim is backed by a credible certification, since shoppers and regulators are increasingly sceptical of vague green messaging. Being specific about what a pack is made from and how to dispose of it is more persuasive than a generic eco badge.</p>`,
       },
       {
         heading: "Fix the inks, laminates, and closures",
@@ -296,11 +296,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Corrugated for sustainable shipping",
-        body: `<p>For e-commerce, recyclable corrugated board protects products through the carrier network and is widely accepted in kerbside recycling. Paired with paper void fill instead of plastic, it lets a brand ship responsibly end to end. Sturdy, recyclable ${cat("custom-corrugated-boxes", "corrugated boxes")} are the backbone of a low-waste shipping program.</p> <p>Right-sizing the box is an underrated green move as well: a pack sized to the product uses less material and cuts the dimensional weight you pay to ship, so sustainability and cost savings often point in the same direction. Trimming empty space is one of the easiest wins available.</p>`,
+        body: `<p>For e-commerce, recyclable corrugated board protects products through the carrier network and is widely accepted in kerbside recycling. Paired with paper void fill instead of plastic, it lets a brand ship responsibly end to end. Sturdy, recyclable ${cat("custom-corrugated-boxes", "custom corrugated shipping boxes")} are the backbone of a low-waste shipping program.</p> <p>Right-sizing the box is an underrated green move as well: a pack sized to the product uses less material and cuts the dimensional weight you pay to ship, so sustainability and cost savings often point in the same direction. Trimming empty space is one of the easiest wins available.</p>`,
       },
       {
         heading: "Stay premium while going green",
-        body: `<p>Eco does not mean plain. Embossing, matte finishes, and the natural texture of recycled board often look more distinctive than a glossy conventional box, and they photograph well for values-led shoppers. A credible eco story on a well-designed box lifts perceived value — the same detail-led thinking behind our ${post("packaging-finishes-foil-emboss-and-spot-uv", "finishes guide")}.</p> <p>Because eco stocks and finishes are evolving quickly, it is worth revisiting your packaging spec periodically to take advantage of newer, lower-impact options. A brand that keeps improving its packaging footprint has a genuine, ongoing story to tell rather than a one-off claim.</p>`,
+        body: `<p>Eco does not mean plain. Embossing, matte finishes, and the natural texture of recycled board often look more distinctive than a glossy conventional box, and they photograph well for values-led shoppers. A credible eco story on a well-designed box lifts perceived value — the same detail-led thinking behind our ${post("packaging-finishes-foil-emboss-and-spot-uv", "guide to packaging finishes")}.</p> <p>Because eco stocks and finishes are evolving quickly, it is worth revisiting your packaging spec periodically to take advantage of newer, lower-impact options. A brand that keeps improving its packaging footprint has a genuine, ongoing story to tell rather than a one-off claim.</p>`,
       },
       {
         heading: "Building a credible eco story",
@@ -345,7 +345,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Labelling and ingredients",
-        body: `<p>Soap packaging should carry the ingredients, weight, and any claims clearly, which matters for natural and sensitive-skin buyers making a considered choice. Plan the panel layout so required information stays legible alongside the branding, and keep the design uncluttered. Clean, informative packaging reassures buyers the way it does across ${cat("custom-cosmetic-boxes-packaging", "cosmetic packaging")} more broadly.</p> <p>Because natural and sensitive-skin buyers read labels closely, clear callouts for key ingredients or free-from claims can be as persuasive as the design itself. Giving those details a clean, legible place on the pack respects the considered way this audience shops.</p>`,
+        body: `<p>Soap packaging should carry the ingredients, weight, and any claims clearly, which matters for natural and sensitive-skin buyers making a considered choice. Plan the panel layout so required information stays legible alongside the branding, and keep the design uncluttered. Clean, informative packaging reassures buyers the way it does across ${cat("custom-cosmetic-boxes-packaging", "custom cosmetic packaging boxes")} more broadly.</p> <p>Because natural and sensitive-skin buyers read labels closely, clear callouts for key ingredients or free-from claims can be as persuasive as the design itself. Giving those details a clean, legible place on the pack respects the considered way this audience shops.</p>`,
       },
       {
         heading: "Eco options fit the category",
@@ -394,7 +394,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Windows and finishes add appeal",
-        body: `<p>A window can showcase a coloured or decorative candle, while finishes like soft-touch matte, foil, and spot gloss make the box feel expensive and photograph beautifully. Used with restraint, these details lift the whole product. The right finish for the look you want is covered in our ${post("packaging-finishes-foil-emboss-and-spot-uv", "finishes guide")}.</p> <p>Finishes should account for how candles are often displayed at home, sometimes near a flame or in a bathroom, so a durable, wipeable surface can be a practical as well as an aesthetic choice. A soft-touch or laminated finish keeps the box looking good in real-world use.</p>`,
+        body: `<p>A window can showcase a coloured or decorative candle, while finishes like soft-touch matte, foil, and spot gloss make the box feel expensive and photograph beautifully. Used with restraint, these details lift the whole product. The right finish for the look you want is covered in our ${post("packaging-finishes-foil-emboss-and-spot-uv", "guide to packaging finishes")}.</p> <p>Finishes should account for how candles are often displayed at home, sometimes near a flame or in a bathroom, so a durable, wipeable surface can be a practical as well as an aesthetic choice. A soft-touch or laminated finish keeps the box looking good in real-world use.</p>`,
       },
       {
         heading: "Branding and consistency",
@@ -479,7 +479,7 @@ export const blogPosts: BlogPost[] = [
     sections: [
       {
         heading: "Foil stamping: metallic impact",
-        body: `<p>Foil stamping presses a thin metallic film — gold, silver, rose, or holographic — onto the board, giving a bright, reflective shine that instantly signals luxury. It is most effective applied to a single element, like a logo or border, against a restrained background. On premium formats such as ${cat("custom-rigid-boxes-packaging", "rigid boxes")}, a foil detail is one of the strongest cues of quality you can add.</p> <p>Foil comes in a wide range of colours and even textured or holographic options, so it can feel classic, modern, or playful depending on the choice. Because it draws the eye so strongly, foil works best as a single focal point that leads the customer to your logo or name.</p>`,
+        body: `<p>Foil stamping presses a thin metallic film — gold, silver, rose, or holographic — onto the board, giving a bright, reflective shine that instantly signals luxury. It is most effective applied to a single element, like a logo or border, against a restrained background. On premium formats such as ${cat("custom-rigid-boxes-packaging", "premium rigid boxes")}, a foil detail is one of the strongest cues of quality you can add.</p> <p>Foil comes in a wide range of colours and even textured or holographic options, so it can feel classic, modern, or playful depending on the choice. Because it draws the eye so strongly, foil works best as a single focal point that leads the customer to your logo or name.</p>`,
       },
       {
         heading: "Embossing and debossing: tactile detail",
@@ -493,11 +493,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         heading: "Spot UV and soft-touch: contrast and feel",
-        body: `<p>Spot UV applies a glossy coating to selected areas over a matte base, creating a subtle shine-versus-matte contrast that catches the light as the box turns. Soft-touch lamination gives the whole box a velvety, tactile surface that feels immediately premium. The two pair beautifully — a soft-touch base with spot UV on the logo is a modern, understated luxury look used across ${cat("custom-cosmetic-boxes-packaging", "cosmetic packaging")} and beyond.</p> <p>Soft-touch does show fingerprints a little more than a standard matte, so it suits products that are handled briefly and admired rather than passed around constantly. Where that is a concern, a standard matte laminate with spot UV gives a similar premium contrast with more resilience.</p>`,
+        body: `<p>Spot UV applies a glossy coating to selected areas over a matte base, creating a subtle shine-versus-matte contrast that catches the light as the box turns. Soft-touch lamination gives the whole box a velvety, tactile surface that feels immediately premium. The two pair beautifully — a soft-touch base with spot UV on the logo is a modern, understated luxury look used across ${cat("custom-cosmetic-boxes-packaging", "custom cosmetic packaging boxes")} and beyond.</p> <p>Soft-touch does show fingerprints a little more than a standard matte, so it suits products that are handled briefly and admired rather than passed around constantly. Where that is a concern, a standard matte laminate with spot UV gives a similar premium contrast with more resilience.</p>`,
       },
       {
         heading: "Match the finish to the product",
-        body: `<p>Finishing should follow the product and price point. Premium and gift products can carry foil and soft-touch together; high-volume retail is usually better served by strong print and one accent. Restraint is the rule — one or two deliberate finishes elevate, while too many compete. If you are still choosing the underlying stock, pair the finish decision with our ${post("how-to-choose-the-right-custom-box-material", "material guide")}.</p> <p>The most common finishing mistake is using too many effects at once, which makes a box look busy and cheaper rather than more premium. Choosing one or two finishes that genuinely support the product, and applying them with restraint, is what creates a considered, high-end result.</p>`,
+        body: `<p>Finishing should follow the product and price point. Premium and gift products can carry foil and soft-touch together; high-volume retail is usually better served by strong print and one accent. Restraint is the rule — one or two deliberate finishes elevate, while too many compete. If you are still choosing the underlying stock, pair the finish decision with our ${post("how-to-choose-the-right-custom-box-material", "guide to choosing box materials")}.</p> <p>The most common finishing mistake is using too many effects at once, which makes a box look busy and cheaper rather than more premium. Choosing one or two finishes that genuinely support the product, and applying them with restraint, is what creates a considered, high-end result.</p>`,
       },
       {
         heading: "Choosing finishes with restraint",

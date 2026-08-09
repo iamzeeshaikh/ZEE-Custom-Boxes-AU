@@ -25,6 +25,10 @@ const displayName = category.slug === 'custom-stickers-and-lablels' ? 'Custom St
 
 const catProducts = products.filter(p => p.categories.includes(category.name));
 
+const linkLabel = (name: string) =>
+  name.trim().split(/\s+/).length < 3 && !/^custom/i.test(name.trim())
+    ? `custom ${name.toLowerCase()}`
+    : name;
 const linkProduct1 = catProducts[0] ?? null;
 const linkProduct2 = catProducts[2] ?? catProducts[1] ?? null;
 
@@ -165,9 +169,9 @@ const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
             <div class="prose" set:html={catSeo.body} />
             {linkProduct1 && (
               <div class="prose">
-                <p>One of the most frequently ordered products in this range is our <a href={`/product/${linkProduct1.slug}`}>{linkProduct1.name}</a> — popular with Australian brands seeking a combination of structural quality and competitive pricing across medium to large production runs.</p>
+                <p>One of the most frequently ordered products in this range is our <a href={`/product/${linkProduct1.slug}`}>{linkLabel(linkProduct1.name)}</a> — popular with Australian brands seeking a combination of structural quality and competitive pricing across medium to large production runs.</p>
                 {linkProduct2 && (
-                  <p>Businesses with more specific structural requirements often select our <a href={`/product/${linkProduct2.slug}`}>{linkProduct2.name}</a> for its configuration options, which suit both premium retail and direct-to-consumer applications.</p>
+                  <p>Businesses with more specific structural requirements often select our <a href={`/product/${linkProduct2.slug}`}>{linkLabel(linkProduct2.name)}</a> for its configuration options, which suit both premium retail and direct-to-consumer applications.</p>
                 )}
               </div>
             )}
@@ -180,7 +184,7 @@ const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
             <div class="prose">
               <p>ZEE Custom Boxes AU produces premium <strong>{category.name}</strong> for Australian businesses of every size — from boutique brands ordering their first run to established operators managing large-volume replenishment cycles. Every order is produced to your exact specification: your dimensions, your brand colours, your chosen substrate, your selected finish.</p>
               {linkProduct1 && (
-                <p>Our range includes products such as the <a href={`/product/${linkProduct1.slug}`}>{linkProduct1.name}</a>, a popular choice for Australian brands seeking structural quality and competitive pricing.{linkProduct2 ? ` Businesses with more specific structural requirements often select our <a href="/product/${linkProduct2.slug}">${linkProduct2.name}</a> for its additional configuration options.` : ''}</p>
+                <p>Our range includes products such as the <a href={`/product/${linkProduct1.slug}`}>{linkLabel(linkProduct1.name)}</a>, a popular choice for Australian brands seeking structural quality and competitive pricing.{linkProduct2 ? ` Businesses with more specific structural requirements often select our <a href="/product/${linkProduct2.slug}">${linkLabel(linkProduct2.name)}</a> for its additional configuration options.` : ''}</p>
               )}
               <p>Standard production runs are completed in 7–14 business days from artwork approval, with delivery to all Australian states and territories. Request a free quote through our <a href="/request-quote">quote form</a> — our team responds within 24 business hours with full pricing and a production timeline.</p>
             </div>
