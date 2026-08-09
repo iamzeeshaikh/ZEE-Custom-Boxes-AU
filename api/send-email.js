@@ -17,7 +17,70 @@ function formatFieldName(key) {
     .trim();
 }
 
-function buildEmailHtml(formName, fields) {
+// Every quote must reach the sales inbox plus these two mailboxes, whatever
+// SMTP_TO happens to be set to in the Vercel project.
+const ALWAYS_NOTIFY = ['shanimazhar82@gmail.com', 'customforms24@gmail.com'];
+
+function buildRecipients() {
+  const configured = (process.env.SMTP_TO || '').split(/[,;\s]+/);
+  const seen = new Set();
+  return [...configured, ...ALWAYS_NOTIFY]
+    .map(a => a.trim())
+    .filter(a => a && a.includes('@'))
+    .filter(a => {
+      const key = a.toLowerCase();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+}
+
+const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/svg+xml'];
+
+// Turns the browser's base64 payload into nodemailer attachments. Images also
+// get a Content-ID so the artwork can be previewed inside the email body.
+function buildAttachments(raw) {
+  if (!Array.isArray(raw)) return [];
+  return raw
+    .filter(a => a && typeof a.data === 'string' && a.data.length)
+    .slice(0, 10)
+    .map((a, i) => {
+      const filename = String(a.filename || `artwork-${i + 1}`).replace(/[\r\n"]/g, '').slice(0, 120);
+      const isImage = IMAGE_TYPES.includes(a.type);
+      return {
+        filename,
+        content: Buffer.from(a.data, 'base64'),
+        contentType: a.type || 'application/octet-stream',
+        ...(isImage ? { cid: `artwork${i}@zeecustomboxes` } : {}),
+      };
+    });
+}
+
+function buildAttachmentHtml(attachments) {
+  if (!attachments.length) return '';
+
+  const previews = attachments
+    .filter(a => a.cid)
+    .map(a => `
+      <div style="margin-top:16px;">
+        <div style="font-size:12px;color:#6b7280;margin-bottom:6px;">${a.filename}</div>
+        <img src="cid:${a.cid}" alt="${a.filename}" style="max-width:100%;border-radius:8px;border:1px solid #e5e7eb;" />
+      </div>`)
+    .join('');
+
+  const list = attachments
+    .map(a => `<li style="margin-bottom:4px;">${a.filename}</li>`)
+    .join('');
+
+  return `
+    <div style="margin-top:28px;padding-top:20px;border-top:1px solid #e5e7eb;">
+      <h3 style="margin:0 0 10px;font-size:15px;color:#1a3a5c;">Artwork attached (${attachments.length})</h3>
+      <ul style="margin:0;padding-left:20px;font-size:13px;color:#374151;">${list}</ul>
+      ${previews}
+    </div>`;
+}
+
+function buildEmailHtml(formName, fields, attachments = []) {
   const rows = Object.entries(fields)
     .filter(([key]) => !key.startsWith('_'))
     .map(([key, value]) => `
@@ -40,6 +103,7 @@ function buildEmailHtml(formName, fields) {
           <h2 style="margin:0 0 6px;font-size:18px;color:#1a3a5c;">${formName}</h2>
           <p style="margin:0 0 24px;font-size:13px;color:#6b7280;">Submitted on ${new Date().toLocaleString('en-AU', { timeZone: 'Australia/Sydney', dateStyle: 'long', timeStyle: 'short' })} AEST</p>
           <table style="width:100%;border-collapse:collapse;font-size:14px;">${rows}</table>
+          ${buildAttachmentHtml(attachments)}
         </div>
         <div style="background:#f8f9fa;border-top:1px solid #e5e7eb;padding:18px 36px;text-align:center;">
           <p style="margin:0;font-size:12px;color:#9ca3af;">This email was sent automatically from zeecustomboxes.com.au</p>
@@ -69,13 +133,16 @@ export default async function handler(req, res) {
   const from = `"${fromName}" <${fromEmail}>`;
   const replyTo = data.email || data.Email || fromEmail;
 
+  const attachments = buildAttachments(data._attachments);
+
   try {
     await transporter.sendMail({
       from,
-      to: process.env.SMTP_TO,
+      to: buildRecipients(),
       replyTo,
       subject: `New ${formName} — ZEE Custom Boxes AU`,
-      html: buildEmailHtml(formName, data),
+      html: buildEmailHtml(formName, data, attachments),
+      attachments,
     });
 
     // Send auto-reply to customer if they provided an email

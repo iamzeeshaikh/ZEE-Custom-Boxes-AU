@@ -349,21 +349,62 @@ const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
           if (typeof value === 'string') data[key] = value;
         });
 
-        // Capture file name if present (artwork / file inputs)
-        form.querySelectorAll<HTMLInputElement>('input[type="file"]').forEach(input => {
-          if (input.files && input.files[0]) {
-            data[input.name || 'attachment'] = input.files[0].name;
-          }
+        // Read the artwork files themselves so they arrive as real email
+        // attachments. Vercel caps a function request body at 4.5 MB, and
+        // base64 inflates a file by a third — so only send what fits and list
+        // the rest by name so the team knows to chase them up.
+        const MAX_UPLOAD_BYTES = 3 * 1024 * 1024;
+        const attachments: { filename: string; type: string; data: string }[] = [];
+        const tooLarge: string[] = [];
+        let uploadedBytes = 0;
+
+        const readAsBase64 = (file: File) => new Promise<string>((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onload = () => resolve(String(reader.result).split(',')[1] || '');
+          reader.onerror = () => reject(reader.error);
+          reader.readAsDataURL(file);
         });
 
+        for (const input of Array.from(form.querySelectorAll<HTMLInputElement>('input[type="file"]'))) {
+          const files = Array.from(input.files || []);
+          if (!files.length) continue;
+
+          data[input.name || 'artwork'] = files.map(f => f.name).join(', ');
+
+          for (const file of files) {
+            if (uploadedBytes + file.size > MAX_UPLOAD_BYTES) {
+              tooLarge.push(file.name);
+              continue;
+            }
+            try {
+              attachments.push({ filename: file.name, type: file.type, data: await readAsBase64(file) });
+              uploadedBytes += file.size;
+            } catch {
+              tooLarge.push(file.name);
+            }
+          }
+        }
+
         data._formName = form.dataset.emailForm || 'Website Enquiry';
+        if (attachments.length) data._attachments = attachments as any;
+        if (tooLarge.length) data['Files too large to attach'] = tooLarge.join(', ');
+
+        const post = (payload: Record<string, string>) => fetch('/api/send-email', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
 
         try {
-          const res = await fetch('/api/send-email', {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(data),
-          });
+          let res = await post(data);
+
+          // A rejected upload must never cost us the enquiry itself — resend
+          // the details without the artwork if the payload was too big.
+          if (!res.ok && attachments.length) {
+            const { _attachments, ...withoutFiles } = data as Record<string, any>;
+            withoutFiles['Files too large to attach'] = [...tooLarge, ...attachments.map(a => a.filename)].join(', ');
+            res = await post(withoutFiles);
+          }
 
           if (res.ok) {
             window.location.href = '/thank-you';
