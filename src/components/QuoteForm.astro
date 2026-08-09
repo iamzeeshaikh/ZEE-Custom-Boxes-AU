@@ -113,7 +113,7 @@ import { SITE } from '../config/site';
 
 .quote-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 5rem;
   align-items: start;
 }
@@ -192,7 +192,7 @@ import { SITE } from '../config/site';
 
 .form-row {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 1rem;
 }
 
@@ -248,11 +248,32 @@ import { SITE } from '../config/site';
 }
 
 @media (max-width: 900px) {
-  .quote-inner { grid-template-columns: 1fr; gap: 3rem; }
+  /* plain `1fr` is minmax(auto, 1fr) — the auto floor is exactly what stopped
+     the single column from shrinking below its form's min-content width. */
+  .quote-inner { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
 }
 
 @media (max-width: 560px) {
-  .form-row { grid-template-columns: 1fr; }
+  .form-row { grid-template-columns: minmax(0, 1fr); }
   .quote-form-wrap { padding: 1.75rem; }
+}
+
+/* Inputs keep an intrinsic width from their default `size`, and as grid/flex
+   children they default to min-width:auto, so the form refused to shrink below
+   334px. On a 320px phone that forced the layout viewport wider and the browser
+   zoomed the whole page out. */
+.quote-inner,
+.form-row {
+  min-width: 0;
+}
+.quote-form-wrap input,
+.quote-form-wrap select,
+.quote-form-wrap textarea {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+@media (max-width: 400px) {
+  .quote-form-wrap { padding: 1.15rem; }
 }
 </style>

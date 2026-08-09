@@ -1353,7 +1353,13 @@ const faqSchema = {
 }
 
 @media (max-width: 900px) {
-  .hero { padding: 5rem 0 4rem; }
+  .hero {
+  padding: 5rem 0 4rem;
+  /* The decorative glows are 600px and 400px circles positioned off the edges.
+     Without clipping they extend the scrollable area and widen the layout
+     viewport on phones. They are aria-hidden decoration, so clipping is safe. */
+  overflow: hidden;
+}
   .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
   .hero-visual { display: none; }
   .cat-grid-prem { grid-template-columns: repeat(2, minmax(0, 1fr)); }

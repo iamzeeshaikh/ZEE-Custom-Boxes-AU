@@ -449,6 +449,15 @@ const currentPath = Astro.url.pathname;
   .btn-quote { padding: 0.55rem 0.7rem; font-size: 0.75rem; white-space: nowrap; }
   .nav-toggle { padding: 0.4rem; }
 }
+
+/* nav-actions was flex-shrink:0, so the CTA plus burger held a 168px floor and
+   the header could not fit a 360px phone — the layout viewport stretched to
+   381px and the browser zoomed the page out. */
+@media (max-width: 400px) {
+  .nav-actions { flex-shrink: 1; min-width: 0; }
+  .btn-quote { padding: 0.5rem 0.55rem; font-size: 0.7rem; }
+  .logo-sub { display: none; }
+}
 </style>
 
 <script>
