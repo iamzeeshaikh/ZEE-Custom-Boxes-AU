@@ -33,7 +33,18 @@ const homeSchema = {
   "url": SITE.url,
   "telephone": SITE.phone,
   "email": SITE.email,
-  "address": { "@type": "PostalAddress", "addressCountry": "AU" },
+  "logo": new URL(SITE.logo, SITE.url).href,
+  // Every other page carries the full postal address; the homepage node only
+  // had addressCountry, which is not enough for a LocalBusiness and left the
+  // most-crawled page weaker than the rest of the site.
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "903/50 Clarence St",
+    "addressLocality": "Sydney",
+    "addressRegion": "NSW",
+    "postalCode": "2000",
+    "addressCountry": "AU"
+  },
   "priceRange": "$$"
 };
 
