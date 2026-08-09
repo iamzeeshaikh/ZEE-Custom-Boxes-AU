@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="ZEE Custom Boxes AU">
+  <defs>
+    <linearGradient id="tile" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a3a5c"/>
+      <stop offset="100%" stop-color="#0d2035"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="#ffffff"/>
+  <rect x="136" y="96" width="240" height="240" rx="54" fill="url(#tile)"/>
+  <rect x="148" y="108" width="216" height="216" rx="42" fill="none" stroke="#c9a84c" stroke-opacity="0.4" stroke-width="3"/>
+  <path d="M186 158 H326 V192 L246 278 H326 V312 H186 V278 L266 192 H186 Z" fill="#c9a84c"/>
+  <text x="256" y="404" font-family="Georgia, 'Playfair Display', serif" font-size="46" font-weight="700" fill="#1a3a5c" text-anchor="middle">ZEE CUSTOM BOXES</text>
+  <text x="256" y="442" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="500" fill="#c9a84c" letter-spacing="4" text-anchor="middle">AUSTRALIA</text>
+</svg>

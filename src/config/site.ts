@@ -6,7 +6,7 @@ export const SITE = {
   phone: '+61 488 860 926',
   email: 'info@zeecustomboxes.com.au',
   address: '903/50 Clarence St, Sydney NSW 2000, Australia',
-  logo: '/images/logo.svg',
+  logo: '/images/logo.png',
   socialLinks: {
     facebook: 'https://www.facebook.com/zeecustomboxes',
     instagram: 'https://www.instagram.com/zeecustomboxes',
