@@ -74,7 +74,7 @@ const currentPath = Astro.url.pathname;
 
           <!-- Logo -->
           <a href="/" class="logo" aria-label={SITE.name}>
-            <img src="/images/zee-logo.png" alt="ZEE Custom Boxes AU" width="242" height="168" class="logo-img" />
+            <img src="/images/zee-logo-header.png" alt="ZEE Custom Boxes AU" width="494" height="228" class="logo-img" />
           </a>
 
           <!-- Nav links -->
@@ -383,9 +383,23 @@ const currentPath = Astro.url.pathname;
   .cols-5 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
+/* Tablet portrait (iPads are 810-834px wide) still gets the desktop nav, and at
+   full size the links plus the quote button are ~710px — wider than the row, so
+   the page scrolled sideways. Tighten the links and shrink the logo here. */
+@media (min-width: 769px) and (max-width: 1023px) {
+  .logo-img { height: 52px; }
+  .nav-link { padding: 0.4rem 0.4rem; font-size: 0.8rem; }
+  .btn-quote { padding: 0.5rem 0.75rem; font-size: 0.8rem; }
+  .nav-actions { margin-left: 0.35rem; }
+}
+
 @media (max-width: 768px) {
   .header-top { display: none; }
   .nav-toggle { display: flex; }
+  /* The links become an off-canvas drawer, so push the quote button and burger
+     to the right edge instead of leaving them packed against the logo. */
+  .nav-actions { margin-left: auto; }
+  .logo-img { height: 64px; }
 
   /* Drawer is translated off-screen (not offset) so it never widens the page,
      and stays visibility:hidden while closed so it is out of the tab order. */
@@ -433,7 +447,7 @@ const currentPath = Astro.url.pathname;
 /* Small phones: keep logo + CTA + burger on one row without overflowing */
 @media (max-width: 480px) {
   .logo-img { height: 58px; }
-  .nav-actions { gap: 0.4rem; margin-left: 0.35rem; }
+  .nav-actions { gap: 0.4rem; }
   .btn-quote { padding: 0.55rem 0.7rem; font-size: 0.75rem; white-space: nowrap; }
   .nav-toggle { padding: 0.4rem; }
 }
@@ -444,7 +458,7 @@ const currentPath = Astro.url.pathname;
 @media (max-width: 400px) {
   .nav-actions { flex-shrink: 1; min-width: 0; }
   .btn-quote { padding: 0.5rem 0.55rem; font-size: 0.7rem; }
-  .logo-img { height: 50px; }
+  .logo-img { height: 52px; }
 }
 </style>
 
