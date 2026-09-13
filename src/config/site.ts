@@ -4,6 +4,8 @@ export const SITE = {
   url: 'https://zeecustomboxes.com.au',
   description: 'Premium custom packaging boxes in Australia. Free design, fast turnaround, wholesale prices. Custom boxes for cosmetics, food, retail, gifts and more.',
   phone: '+61 488 860 926',
+  phoneUs: '+1 (503) 358-0443',
+  phoneUsTel: '+15033580443',
   email: 'info@zeecustomboxes.com.au',
   address: '903/50 Clarence St, Sydney NSW 2000, Australia',
   logo: '/images/logo.png',

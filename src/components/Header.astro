@@ -48,6 +48,10 @@ const currentPath = Astro.url.pathname;
             <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
             {SITE.phone}
           </a>
+          <a href={`tel:${SITE.phoneUsTel}`} class="contact-link">
+            <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            {SITE.phoneUs} (USA)
+          </a>
           <a href={`mailto:${SITE.email}`} class="contact-link">
             <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
             {SITE.email}
@@ -70,11 +74,7 @@ const currentPath = Astro.url.pathname;
 
           <!-- Logo -->
           <a href="/" class="logo" aria-label={SITE.name}>
-            <div class="logo-mark"><span class="logo-z">Z</span></div>
-            <div class="logo-text">
-              <span class="logo-name">ZEE Custom Boxes</span>
-              <span class="logo-sub">AU — Premium Packaging</span>
-            </div>
+            <img src="/images/zee-logo.png" alt="ZEE Custom Boxes AU" width="242" height="168" class="logo-img" />
           </a>
 
           <!-- Nav links -->
@@ -228,21 +228,12 @@ const currentPath = Astro.url.pathname;
 
 .nav-inner {
   display: flex; align-items: center;
-  gap: 0.25rem; padding: 0.85rem 0;
+  gap: 0.25rem; padding: 0.65rem 0;
 }
 
 /* ── Logo ───────────────────────────────────────────── */
-.logo { display: flex; align-items: center; gap: 0.7rem; text-decoration: none; flex-shrink: 0; }
-.logo-mark {
-  width: 40px; height: 40px;
-  background: linear-gradient(135deg, var(--color-navy), var(--color-navy-dark));
-  border-radius: 9px; display: flex; align-items: center; justify-content: center; position: relative;
-}
-.logo-mark::after { content: ''; position: absolute; inset: 2px; border: 1px solid rgba(201,168,76,0.4); border-radius: 7px; }
-.logo-z { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; color: var(--color-gold); line-height: 1; }
-.logo-text { display: flex; flex-direction: column; }
-.logo-name { font-family: var(--font-display); font-size: 0.95rem; font-weight: 700; color: var(--color-navy); line-height: 1.2; }
-.logo-sub { font-size: 0.6rem; font-weight: 500; color: var(--color-gold); letter-spacing: 0.08em; text-transform: uppercase; }
+.logo { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
+.logo-img { display: block; height: 52px; width: auto; }
 
 /* ── Nav links ──────────────────────────────────────── */
 .nav-links { display: flex; align-items: center; gap: 0.05rem; margin-left: auto; }
@@ -441,10 +432,7 @@ const currentPath = Astro.url.pathname;
 
 /* Small phones: keep logo + CTA + burger on one row without overflowing */
 @media (max-width: 480px) {
-  .logo { gap: 0.5rem; min-width: 0; }
-  .logo-text { min-width: 0; }
-  .logo-name { font-size: 0.85rem; }
-  .logo-sub { font-size: 0.55rem; letter-spacing: 0.05em; }
+  .logo-img { height: 44px; }
   .nav-actions { gap: 0.4rem; margin-left: 0.35rem; }
   .btn-quote { padding: 0.55rem 0.7rem; font-size: 0.75rem; white-space: nowrap; }
   .nav-toggle { padding: 0.4rem; }
@@ -456,7 +444,7 @@ const currentPath = Astro.url.pathname;
 @media (max-width: 400px) {
   .nav-actions { flex-shrink: 1; min-width: 0; }
   .btn-quote { padding: 0.5rem 0.55rem; font-size: 0.7rem; }
-  .logo-sub { display: none; }
+  .logo-img { height: 40px; }
 }
 </style>
 
