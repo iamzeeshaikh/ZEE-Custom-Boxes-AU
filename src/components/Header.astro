@@ -228,12 +228,12 @@ const currentPath = Astro.url.pathname;
 
 .nav-inner {
   display: flex; align-items: center;
-  gap: 0.25rem; padding: 0.65rem 0;
+  gap: 0.25rem; padding: 0.45rem 0;
 }
 
 /* ── Logo ───────────────────────────────────────────── */
 .logo { display: flex; align-items: center; text-decoration: none; flex-shrink: 0; }
-.logo-img { display: block; height: 52px; width: auto; }
+.logo-img { display: block; height: 76px; width: auto; }
 
 /* ── Nav links ──────────────────────────────────────── */
 .nav-links { display: flex; align-items: center; gap: 0.05rem; margin-left: auto; }
@@ -432,7 +432,7 @@ const currentPath = Astro.url.pathname;
 
 /* Small phones: keep logo + CTA + burger on one row without overflowing */
 @media (max-width: 480px) {
-  .logo-img { height: 44px; }
+  .logo-img { height: 58px; }
   .nav-actions { gap: 0.4rem; margin-left: 0.35rem; }
   .btn-quote { padding: 0.55rem 0.7rem; font-size: 0.75rem; white-space: nowrap; }
   .nav-toggle { padding: 0.4rem; }
@@ -444,7 +444,7 @@ const currentPath = Astro.url.pathname;
 @media (max-width: 400px) {
   .nav-actions { flex-shrink: 1; min-width: 0; }
   .btn-quote { padding: 0.5rem 0.55rem; font-size: 0.7rem; }
-  .logo-img { height: 40px; }
+  .logo-img { height: 50px; }
 }
 </style>
 
