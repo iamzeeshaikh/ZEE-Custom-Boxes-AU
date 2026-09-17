@@ -6,10 +6,28 @@ import { SITE } from '../config/site';
 // kraft ($0.95) + unprinted (-$0.18) = $0.77, x 0.82 (10,000+ qty tier),
 // x 0.88 (estimate lower bound) ~= $0.55/unit. It is the real advertised
 // "from" price, never an invented number.
-const FROM_PRICE = '0.55';
-const CURRENCY = 'AUD';
-// Refresh annually.
-const PRICE_VALID_UNTIL = '2027-08-05';
+//
+// These are exported so the visible "from" price rendered on the product page
+// and the product cards reads from the same constants as the Offer below. The
+// schema figure and the on-page figure therefore cannot drift apart.
+export const FROM_PRICE = '0.55';
+export const CURRENCY = 'AUD';
+
+/** Site-wide display convention for money, e.g. "AUD $0.55". */
+export const FROM_PRICE_DISPLAY = `${CURRENCY} $${FROM_PRICE}`;
+
+/** Plain-language note explaining what the "from" rate covers. */
+export const FROM_PRICE_NOTE =
+  'Starting wholesale rate for unprinted kraft at the 10,000+ unit tier. Your final price depends on size, material, printing, finish and quantity.';
+
+// Offer validity is computed at build time as today + 1 year, so a rebuild
+// always ships a future date instead of a hard-coded one going stale.
+const BUILD_DATE = new Date();
+const PRICE_VALID_UNTIL = new Date(
+  Date.UTC(BUILD_DATE.getUTCFullYear() + 1, BUILD_DATE.getUTCMonth(), BUILD_DATE.getUTCDate())
+)
+  .toISOString()
+  .slice(0, 10);
 
 type Product = {
   name: string;

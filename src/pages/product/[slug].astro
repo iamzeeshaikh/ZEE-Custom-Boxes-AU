@@ -5,7 +5,7 @@ import { SITE } from '../../config/site';
 import products from '../../data/products.json';
 import { buildRichDescription } from '../../utils/richDescription';
 import { buildProductFaqs } from '../../utils/productFaqs';
-import { buildProductSchema } from '../../utils/productSchema';
+import { buildProductSchema, FROM_PRICE_DISPLAY, FROM_PRICE_NOTE } from '../../utils/productSchema';
 import { imgFull, imgThumb, imgSrcset } from '../../utils/img';
 
 export async function getStaticPaths() {
@@ -172,6 +172,16 @@ const productSchema = {
           <span class="rating-count">127 reviews</span>
           <span class="rating-sep">·</span>
           <span class="in-stock">✓ In Stock</span>
+        </div>
+
+        <!-- Starting price — same constants the Product Offer schema uses -->
+        <div class="product-price-block">
+          <div class="product-price-line">
+            <span class="product-price-from">From</span>
+            <span class="product-price-amount">{FROM_PRICE_DISPLAY}</span>
+            <span class="product-price-unit">per unit</span>
+          </div>
+          <p class="product-price-note">{FROM_PRICE_NOTE}</p>
         </div>
 
         <div class="info-divider"></div>
@@ -1477,6 +1487,51 @@ const productSchema = {
 .rating-sep { color: var(--color-border); }
 .rating-count { font-size: 0.85rem; color: var(--color-text-muted); text-decoration: underline; cursor: pointer; }
 .in-stock { font-size: 0.8rem; font-weight: 700; color: #22c55e; letter-spacing: 0.03em; }
+
+/* Starting price */
+.product-price-block {
+  margin-bottom: 1rem;
+  padding: 0.875rem 1rem;
+  background: var(--color-off-white);
+  border: 1px solid var(--color-border-light);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-md);
+}
+
+.product-price-line {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.product-price-from {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.product-price-amount {
+  font-size: clamp(1.35rem, 2vw, 1.6rem);
+  font-weight: 700;
+  color: var(--color-navy);
+  line-height: 1.1;
+}
+
+.product-price-unit {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.product-price-note {
+  margin: 0.4rem 0 0;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--color-text-muted);
+}
 
 .info-divider { height: 1px; background: var(--color-border); margin: 1rem 0 1.25rem; }
 
