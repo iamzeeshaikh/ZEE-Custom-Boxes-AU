@@ -6,6 +6,7 @@ import products from '../../data/products.json';
 import { buildRichDescription } from '../../utils/richDescription';
 import { buildProductFaqs } from '../../utils/productFaqs';
 import { buildProductSchema, FROM_PRICE_DISPLAY, FROM_PRICE_NOTE } from '../../utils/productSchema';
+import { buildFaqSchema, parseFaqHtml } from '../../utils/faqSchema';
 import { imgFull, imgThumb, imgSrcset } from '../../utils/img';
 
 export async function getStaticPaths() {
@@ -35,6 +36,10 @@ const images   = (product.images as string[]).map(imgFull);
 
 const richDescription = buildRichDescription(product, primaryCat, primaryCatSlug, related);
 const productFaqs = buildProductFaqs(product, SITE.phone);
+// The FAQ panel renders product.faqs when it exists and the generated set otherwise,
+// so the schema is built from whichever one the page actually shows.
+const faqItems  = hasFaqs ? parseFaqHtml(product.faqs as string) : productFaqs;
+const faqSchema = buildFaqSchema(faqItems);
 
 const breadcrumbSchema = {
   "@context": "https://schema.org",
@@ -60,7 +65,7 @@ const productSchema = {
   preloadImage={images[0]}
   preloadImageSrcset={imgSrcset(product.images[0])}
   preloadImageSizes="(max-width: 900px) 92vw, 700px"
-  schema={[productSchema, breadcrumbSchema]}
+  schema={faqSchema ? [productSchema, breadcrumbSchema, faqSchema] : [productSchema, breadcrumbSchema]}
 >
 
 <!-- ═══════════════════════════════════════════════════════════

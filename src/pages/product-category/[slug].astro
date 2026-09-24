@@ -6,6 +6,7 @@ import { SITE } from '../../config/site';
 import products from '../../data/products.json';
 import categories from '../../data/categories.json';
 import { CATEGORY_SEO, CATEGORY_FAQS } from '../../data/categorySeoContent';
+import { buildFaqSchema } from '../../utils/faqSchema';
 import { CATEGORY_META } from '../../data/categoryMeta';
 import { imgThumb } from '../../utils/img';
 import { buildProductSchema } from '../../utils/productSchema';
@@ -71,13 +72,63 @@ const seoTitle = catMeta?.metaTitle ?? `${category.name} - Custom Packaging Aust
 const seoDesc = catMeta?.metaDescription ?? `Order custom ${category.name} in Australia. Premium quality, free design service, fast turnaround, and wholesale pricing. Request your free quote from ZEE Custom Boxes AU today.`;
 const catSeo = CATEGORY_SEO[category.slug] || null;
 const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
+
+// Hoisted out of the template so the FAQ schema below is built from the exact
+// list the page renders, whether that is the curated set or this fallback.
+const faqItems = catFaqs ?? [
+          {
+            q: `What is the minimum order quantity for ${category.name}?`,
+            a: `There is no minimum order quantity. You can order as few units as your current requirements demand — whether that is a short sampling run of 50 boxes or a wholesale replenishment of 10,000. Our pricing scales with volume, and every quote includes a tiered breakdown across multiple quantities so you can make the most informed decision.`,
+          },
+          {
+            q: `How long does production take for custom ${category.name}?`,
+            a: `Standard production runs are completed in 7–14 business days from the date your artwork is formally approved. Express turnaround is available for time-sensitive orders — lead times vary by volume and specification complexity and are confirmed in your quote before any commitment is required from you.`,
+          },
+          {
+            q: `Is the design service really free of charge?`,
+            a: `Yes — entirely. Our in-house design team creates your structural dieline and full printed artwork at no cost. You receive a photorealistic 3D digital mockup for review, and you can request as many revision rounds as necessary before approving. There are no design fees, no setup charges, and no hidden costs at any stage of the process.`,
+          },
+          {
+            q: `What materials are available for ${category.name}?`,
+            a: `We produce ${category.name} in premium SBS cardboard (250–450 gsm), natural and bleached kraft board (300–400 gsm), rigid greyboard (1–3 mm), and single or double-wall corrugated board. All substrates are available in FSC-certified and recycled-content variants for sustainability-committed brands.`,
+          },
+          {
+            q: `What print finishes can be applied to ${category.name}?`,
+            a: `Our available surface treatments include gloss lamination, soft-touch matte lamination, aqueous eco-coating, spot UV, gold and silver hot foil stamping, holographic foil, embossing, debossing, and custom die-cutting with optional windowing. Multiple finishes can be combined on a single box for layered, premium results.`,
+          },
+          {
+            q: `Can I order ${category.name} in a non-standard custom size?`,
+            a: `All ${category.name} we manufacture are built to your exact specified dimensions. We do not use a fixed size catalogue — you provide the internal or external measurements your product requires, and our team engineers the structural dieline around those specifications precisely.`,
+          },
+          {
+            q: `Do you offer eco-friendly options for ${category.name}?`,
+            a: `Yes. We offer production using recycled board, FSC-certified virgin board, soy-based inks, and water-based aqueous coatings. These options are particularly well-suited to brands in the wellness, food, beauty, and personal care sectors where customers actively seek out sustainable packaging choices.`,
+          },
+          {
+            q: `Do you deliver ${category.name} to all Australian states and territories?`,
+            a: `Yes. We deliver to New South Wales, Victoria, Queensland, Western Australia, South Australia, Tasmania, the Northern Territory, and the Australian Capital Territory. All orders are dispatched fully tracked and can be delivered to commercial, retail, or residential addresses.`,
+          },
+          {
+            q: `Is there a limit on design revision rounds?`,
+            a: `No. You can request as many rounds of revision as you need — changes to colour, layout, typography, structural dimensions, or finish selection — at no additional charge, until every element of the artwork is exactly as you require before you sign off on production.`,
+          },
+          {
+            q: `What artwork file formats do you accept?`,
+            a: `We accept Adobe Illustrator (.ai), print-ready PDF, EPS, and high-resolution TIFF files at a minimum of 300 DPI at the intended print size, with bleed and crop marks included. If you are working with a brand designer or external agency, we can supply the correct structural dieline template for them to work within.`,
+          },
+          {
+            q: `Are volume discounts available on ${category.name}?`,
+            a: `Volume pricing applies to all orders. Our quotes include a tiered pricing breakdown — typically across quantity levels of 250, 500, 1,000, 2,500, and 5,000 units — so you can identify the run size that delivers the most cost-effective per-unit price for your current budget and demand forecast.`,
+          },
+];
+const faqSchema = buildFaqSchema(faqItems);
 ---
 
 <Layout
   title={seoTitle}
   description={seoDesc}
   canonical={`${SITE.url}/product-category/${category.slug}`}
-  schema={[collectionSchema, breadcrumbSchema]}
+  schema={faqSchema ? [collectionSchema, breadcrumbSchema, faqSchema] : [collectionSchema, breadcrumbSchema]}
 >
 
   <!-- Breadcrumb -->
@@ -203,52 +254,7 @@ const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
         <div class="gold-divider"></div>
       </div>
       <div class="faq-list">
-        {(catFaqs ?? [
-          {
-            q: `What is the minimum order quantity for ${category.name}?`,
-            a: `There is no minimum order quantity. You can order as few units as your current requirements demand — whether that is a short sampling run of 50 boxes or a wholesale replenishment of 10,000. Our pricing scales with volume, and every quote includes a tiered breakdown across multiple quantities so you can make the most informed decision.`,
-          },
-          {
-            q: `How long does production take for custom ${category.name}?`,
-            a: `Standard production runs are completed in 7–14 business days from the date your artwork is formally approved. Express turnaround is available for time-sensitive orders — lead times vary by volume and specification complexity and are confirmed in your quote before any commitment is required from you.`,
-          },
-          {
-            q: `Is the design service really free of charge?`,
-            a: `Yes — entirely. Our in-house design team creates your structural dieline and full printed artwork at no cost. You receive a photorealistic 3D digital mockup for review, and you can request as many revision rounds as necessary before approving. There are no design fees, no setup charges, and no hidden costs at any stage of the process.`,
-          },
-          {
-            q: `What materials are available for ${category.name}?`,
-            a: `We produce ${category.name} in premium SBS cardboard (250–450 gsm), natural and bleached kraft board (300–400 gsm), rigid greyboard (1–3 mm), and single or double-wall corrugated board. All substrates are available in FSC-certified and recycled-content variants for sustainability-committed brands.`,
-          },
-          {
-            q: `What print finishes can be applied to ${category.name}?`,
-            a: `Our available surface treatments include gloss lamination, soft-touch matte lamination, aqueous eco-coating, spot UV, gold and silver hot foil stamping, holographic foil, embossing, debossing, and custom die-cutting with optional windowing. Multiple finishes can be combined on a single box for layered, premium results.`,
-          },
-          {
-            q: `Can I order ${category.name} in a non-standard custom size?`,
-            a: `All ${category.name} we manufacture are built to your exact specified dimensions. We do not use a fixed size catalogue — you provide the internal or external measurements your product requires, and our team engineers the structural dieline around those specifications precisely.`,
-          },
-          {
-            q: `Do you offer eco-friendly options for ${category.name}?`,
-            a: `Yes. We offer production using recycled board, FSC-certified virgin board, soy-based inks, and water-based aqueous coatings. These options are particularly well-suited to brands in the wellness, food, beauty, and personal care sectors where customers actively seek out sustainable packaging choices.`,
-          },
-          {
-            q: `Do you deliver ${category.name} to all Australian states and territories?`,
-            a: `Yes. We deliver to New South Wales, Victoria, Queensland, Western Australia, South Australia, Tasmania, the Northern Territory, and the Australian Capital Territory. All orders are dispatched fully tracked and can be delivered to commercial, retail, or residential addresses.`,
-          },
-          {
-            q: `Is there a limit on design revision rounds?`,
-            a: `No. You can request as many rounds of revision as you need — changes to colour, layout, typography, structural dimensions, or finish selection — at no additional charge, until every element of the artwork is exactly as you require before you sign off on production.`,
-          },
-          {
-            q: `What artwork file formats do you accept?`,
-            a: `We accept Adobe Illustrator (.ai), print-ready PDF, EPS, and high-resolution TIFF files at a minimum of 300 DPI at the intended print size, with bleed and crop marks included. If you are working with a brand designer or external agency, we can supply the correct structural dieline template for them to work within.`,
-          },
-          {
-            q: `Are volume discounts available on ${category.name}?`,
-            a: `Volume pricing applies to all orders. Our quotes include a tiered pricing breakdown — typically across quantity levels of 250, 500, 1,000, 2,500, and 5,000 units — so you can identify the run size that delivers the most cost-effective per-unit price for your current budget and demand forecast.`,
-          },
-        ]).map(faq => (
+        {faqItems.map(faq => (
           <div class="faq-item reveal">
             <button class="faq-question">{faq.q}<div class="faq-icon">+</div></button>
             <div class="faq-answer"><p>{faq.a}</p></div>
