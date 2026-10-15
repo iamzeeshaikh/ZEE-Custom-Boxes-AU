@@ -10,6 +10,30 @@ const transporter = nodemailer.createTransport({
   },
 });
 
+// HTML-escape anything that came from the browser before it lands in the email body.
+function esc(value) {
+  return String(value ?? '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+// Mail headers must be a single line — a CR/LF in subject/from/replyTo lets a
+// sender inject extra headers.
+function cleanHeader(value) {
+  return String(value ?? '').replace(/[\r\n]+/g, ' ').trim();
+}
+
+// Exactly one plain address, so the auto-reply can never relay to a list.
+const ONE_EMAIL_RE = /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]+$/;
+function isValidEmail(value) {
+  if (typeof value !== 'string') return false;
+  const v = value.trim();
+  return v.length <= 254 && ONE_EMAIL_RE.test(v);
+}
+
 function formatFieldName(key) {
   return key
     .replace(/([A-Z])/g, ' $1')
@@ -36,24 +60,43 @@ function buildRecipients() {
 }
 
 const IMAGE_TYPES = ['image/jpeg', 'image/png', 'image/webp', 'image/gif', 'image/svg+xml'];
+const ALLOWED_EXTENSIONS = ['jpg', 'jpeg', 'png', 'gif', 'webp', 'pdf', 'ai', 'eps', 'psd', 'zip'];
+const MAX_ATTACHMENT_BYTES = 10 * 1024 * 1024;
 
 // Turns the browser's base64 payload into nodemailer attachments. Images also
 // get a Content-ID so the artwork can be previewed inside the email body.
+// Files with a disallowed extension, or beyond the 10 MB total, are refused
+// but still named in the email so the enquiry itself is never lost.
 function buildAttachments(raw) {
-  if (!Array.isArray(raw)) return [];
-  return raw
+  const attachments = [];
+  const refused = [];
+  if (!Array.isArray(raw)) return { attachments, refused };
+  let totalBytes = 0;
+  raw
     .filter(a => a && typeof a.data === 'string' && a.data.length)
     .slice(0, 10)
-    .map((a, i) => {
+    .forEach((a, i) => {
       const filename = String(a.filename || `artwork-${i + 1}`).replace(/[\r\n"]/g, '').slice(0, 120);
-      const isImage = IMAGE_TYPES.includes(a.type);
-      return {
+      const ext = (filename.split('.').pop() || '').toLowerCase();
+      if (!filename.includes('.') || !ALLOWED_EXTENSIONS.includes(ext)) {
+        refused.push(filename);
+        return;
+      }
+      const content = Buffer.from(a.data, 'base64');
+      if (totalBytes + content.length > MAX_ATTACHMENT_BYTES) {
+        refused.push(filename);
+        return;
+      }
+      totalBytes += content.length;
+      const isImage = IMAGE_TYPES.includes(a.type) && ext !== 'pdf';
+      attachments.push({
         filename,
-        content: Buffer.from(a.data, 'base64'),
-        contentType: a.type || 'application/octet-stream',
+        content,
+        contentType: typeof a.type === 'string' ? cleanHeader(a.type).slice(0, 80) : 'application/octet-stream',
         ...(isImage ? { cid: `artwork${i}@zeecustomboxes` } : {}),
-      };
+      });
     });
+  return { attachments, refused };
 }
 
 function buildAttachmentHtml(attachments) {
@@ -63,13 +106,13 @@ function buildAttachmentHtml(attachments) {
     .filter(a => a.cid)
     .map(a => `
       <div style="margin-top:16px;">
-        <div style="font-size:12px;color:#6b7280;margin-bottom:6px;">${a.filename}</div>
-        <img src="cid:${a.cid}" alt="${a.filename}" style="max-width:100%;border-radius:8px;border:1px solid #e5e7eb;" />
+        <div style="font-size:12px;color:#6b7280;margin-bottom:6px;">${esc(a.filename)}</div>
+        <img src="cid:${a.cid}" alt="${esc(a.filename)}" style="max-width:100%;border-radius:8px;border:1px solid #e5e7eb;" />
       </div>`)
     .join('');
 
   const list = attachments
-    .map(a => `<li style="margin-bottom:4px;">${a.filename}</li>`)
+    .map(a => `<li style="margin-bottom:4px;">${esc(a.filename)}</li>`)
     .join('');
 
   return `
@@ -80,15 +123,19 @@ function buildAttachmentHtml(attachments) {
     </div>`;
 }
 
-function buildEmailHtml(formName, fields, attachments = []) {
+function buildEmailHtml(formName, fields, attachments = [], refused = []) {
   const rows = Object.entries(fields)
     .filter(([key]) => !key.startsWith('_'))
     .map(([key, value]) => `
       <tr>
-        <td style="padding:10px 14px;font-weight:600;color:#1a3a5c;background:#f8f9fa;border:1px solid #e5e7eb;width:35%;vertical-align:top;">${formatFieldName(key)}</td>
-        <td style="padding:10px 14px;color:#374151;border:1px solid #e5e7eb;vertical-align:top;">${value || '—'}</td>
+        <td style="padding:10px 14px;font-weight:600;color:#1a3a5c;background:#f8f9fa;border:1px solid #e5e7eb;width:35%;vertical-align:top;">${esc(formatFieldName(key))}</td>
+        <td style="padding:10px 14px;color:#374151;border:1px solid #e5e7eb;vertical-align:top;">${esc(typeof value === 'object' && value !== null ? JSON.stringify(value) : value) || '—'}</td>
       </tr>`)
     .join('');
+
+  const refusedNote = refused.length
+    ? `<p style="margin:16px 0 0;font-size:13px;color:#b45309;">Attachment refused: ${esc(refused.join(', '))} (only jpg, png, gif, webp, pdf, ai, eps, psd, zip up to 10 MB in total are accepted — ask the customer to resend).</p>`
+    : '';
 
   return `
     <!DOCTYPE html>
@@ -100,10 +147,11 @@ function buildEmailHtml(formName, fields, attachments = []) {
           <div style="font-size:14px;color:rgba(255,255,255,0.65);margin-top:4px;">New Form Submission</div>
         </div>
         <div style="padding:28px 36px;">
-          <h2 style="margin:0 0 6px;font-size:18px;color:#1a3a5c;">${formName}</h2>
+          <h2 style="margin:0 0 6px;font-size:18px;color:#1a3a5c;">${esc(formName)}</h2>
           <p style="margin:0 0 24px;font-size:13px;color:#6b7280;">Submitted on ${new Date().toLocaleString('en-AU', { timeZone: 'Australia/Sydney', dateStyle: 'long', timeStyle: 'short' })} AEST</p>
           <table style="width:100%;border-collapse:collapse;font-size:14px;">${rows}</table>
           ${buildAttachmentHtml(attachments)}
+          ${refusedNote}
         </div>
         <div style="background:#f8f9fa;border-top:1px solid #e5e7eb;padding:18px 36px;text-align:center;">
           <p style="margin:0;font-size:12px;color:#9ca3af;">This email was sent automatically from zeecustomboxes.com.au</p>
@@ -124,16 +172,21 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'Invalid request body' });
   }
 
-  const formName = data._formName || 'Website Enquiry';
+  const formName = cleanHeader(data._formName).slice(0, 120) || 'Website Enquiry';
 
   // Sending as the authenticated mailbox keeps the DKIM signature aligned with
   // the From domain, so Gmail stops appending "via <other domain>".
-  const fromName = process.env.SMTP_FROM_NAME || 'ZEE Custom Boxes AU';
-  const fromEmail = process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER;
+  const fromName = cleanHeader(process.env.SMTP_FROM_NAME || 'ZEE Custom Boxes AU');
+  const fromEmail = cleanHeader(process.env.SMTP_FROM_EMAIL || process.env.SMTP_USER);
   const from = `"${fromName}" <${fromEmail}>`;
-  const replyTo = data.email || data.Email || fromEmail;
+  // Only a single well-formed customer address is used for Reply-To and the
+  // auto-reply; anything else still reaches the owner, just without a copy
+  // going back out.
+  const submitted = typeof data.email === 'string' ? data.email : data.Email;
+  const customerEmail = isValidEmail(submitted) ? submitted.trim() : null;
+  const replyTo = customerEmail || fromEmail;
 
-  const attachments = buildAttachments(data._attachments);
+  const { attachments, refused } = buildAttachments(data._attachments);
 
   try {
     await transporter.sendMail({
@@ -141,16 +194,16 @@ export default async function handler(req, res) {
       to: buildRecipients(),
       replyTo,
       subject: `New ${formName} — ZEE Custom Boxes AU`,
-      html: buildEmailHtml(formName, data, attachments),
+      html: buildEmailHtml(formName, data, attachments, refused),
       attachments,
     });
 
-    // Send auto-reply to customer if they provided an email
-    if (replyTo && replyTo !== fromEmail) {
-      const customerName = data.firstName || data.name || 'there';
+    // Send auto-reply to customer if they provided one valid email
+    if (customerEmail && customerEmail !== fromEmail) {
+      const customerName = esc(cleanHeader(data.firstName || data.name).slice(0, 80) || 'there');
       await transporter.sendMail({
         from,
-        to: replyTo,
+        to: customerEmail,
         subject: `We received your enquiry — ZEE Custom Boxes AU`,
         html: `
           <!DOCTYPE html>
