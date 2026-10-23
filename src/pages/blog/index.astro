@@ -1,4 +1,5 @@
 ---
+import PageFaqs from '../../components/PageFaqs.astro';
 import Layout from '../../layouts/Layout.astro';
 import { blogPosts } from '../../data/blogPosts';
 
@@ -37,6 +38,7 @@ const schema = {
       </div>
     </div>
   </section>
+<PageFaqs pageKey="blog" heading="Questions About Our Packaging Guides" />
 </Layout>
 
 <style>

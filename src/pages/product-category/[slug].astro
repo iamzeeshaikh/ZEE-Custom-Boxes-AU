@@ -6,6 +6,7 @@ import { SITE } from '../../config/site';
 import products from '../../data/products.json';
 import categories from '../../data/categories.json';
 import { CATEGORY_SEO, CATEGORY_FAQS } from '../../data/categorySeoContent';
+import extraFaqs from '../../data/extra-faqs.json';
 import { buildFaqSchema } from '../../utils/faqSchema';
 import { CATEGORY_META } from '../../data/categoryMeta';
 import { imgThumb } from '../../utils/img';
@@ -75,7 +76,7 @@ const catFaqs = CATEGORY_FAQS[category.slug] ?? null;
 
 // Hoisted out of the template so the FAQ schema below is built from the exact
 // list the page renders, whether that is the curated set or this fallback.
-const faqItems = catFaqs ?? [
+const baseFaqs = catFaqs ?? [
           {
             q: `What is the minimum order quantity for ${category.name}?`,
             a: `There is no minimum order quantity. You can order as few units as your current requirements demand — whether that is a short sampling run of 50 boxes or a wholesale replenishment of 10,000. Our pricing scales with volume, and every quote includes a tiered breakdown across multiple quantities so you can make the most informed decision.`,
@@ -121,6 +122,9 @@ const faqItems = catFaqs ?? [
             a: `Volume pricing applies to all orders. Our quotes include a tiered pricing breakdown — typically across quantity levels of 250, 500, 1,000, 2,500, and 5,000 units — so you can identify the run size that delivers the most cost-effective per-unit price for your current budget and demand forecast.`,
           },
 ];
+// Extra questions (src/data/extra-faqs.json) are appended, never substituted,
+// so every category page carries at least ten.
+const faqItems = [...baseFaqs, ...((extraFaqs as Record<string, { q: string; a: string }[]>)[`category:${category.slug}`] ?? [])];
 const faqSchema = buildFaqSchema(faqItems);
 ---
 

@@ -1,4 +1,5 @@
 ---
+import PageFaqs from '../components/PageFaqs.astro';
 import Layout from '../layouts/Layout.astro';
 import { SITE } from '../config/site';
 import categories from '../data/categories.json';
@@ -171,6 +172,7 @@ const quoteSchema = {
     </div>
   </section>
 
+<PageFaqs pageKey="request-quote" heading="Questions About Getting a Quote" />
 </Layout>
 
 <style>

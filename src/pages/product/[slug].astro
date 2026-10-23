@@ -34,11 +34,19 @@ const hasSpecs = Boolean(product.specifications);
 const hasFaqs  = Boolean(product.faqs);
 const images   = (product.images as string[]).map(imgFull);
 
-const richDescription = buildRichDescription(product, primaryCat, primaryCatSlug, related);
-const productFaqs = buildProductFaqs(product, SITE.phone);
+// Hand-written copy (content/WRITING.md) replaces the type template, the short
+// description and the generated FAQs wherever a file exists for this product.
+const copyFiles = import.meta.glob('../../data/product-copy/*.json', { eager: true, import: 'default' }) as Record<string, { intro: string; body: string; faqs: { q: string; a: string }[] }>;
+const copy = copyFiles[`../../data/product-copy/${product.slug}.json`];
+
+const shortDescription = copy?.intro ?? product.shortDescription;
+// Tables scroll inside the same wrapper the template output uses.
+const richDescription = copy ? copy.body.replace(/<table>/g, '<div class="rich-table-wrap"><table>').replace(/<\/table>/g, '</table></div>') : buildRichDescription(product, primaryCat, primaryCatSlug, related);
+const productFaqs = copy?.faqs ?? buildProductFaqs(product, SITE.phone);
+const showFaqHtml = hasFaqs && !copy;
 // The FAQ panel renders product.faqs when it exists and the generated set otherwise,
 // so the schema is built from whichever one the page actually shows.
-const faqItems  = hasFaqs ? parseFaqHtml(product.faqs as string) : productFaqs;
+const faqItems  = showFaqHtml ? parseFaqHtml(product.faqs as string) : productFaqs;
 const faqSchema = buildFaqSchema(faqItems);
 
 const breadcrumbSchema = {
@@ -192,8 +200,8 @@ const productSchema = {
         <div class="info-divider"></div>
 
         <!-- Short description -->
-        {product.shortDescription && (
-          <div class="product-short-desc prose" set:html={product.shortDescription} />
+        {shortDescription && (
+          <div class="product-short-desc prose" set:html={shortDescription} />
         )}
 
         <!-- Trust badges grid -->
@@ -538,7 +546,7 @@ const productSchema = {
 
       <!-- FAQs Panel -->
       <div class="tab-panel" id="panel-3">
-        {hasFaqs ? (
+        {showFaqHtml ? (
           <div class="prose tab-prose" set:html={product.faqs} />
         ) : (
           <div class="faq-list">

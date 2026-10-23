@@ -1,0 +1,577 @@
+[
+ {
+  "key": "category:brown-boxes-packaging",
+  "url": "/product-category/brown-boxes-packaging",
+  "title": "Brown Boxes Packaging",
+  "existingQuestions": [
+   "What is the difference between brown kraft and brown corrugated boxes?",
+   "Is brown packaging food-safe?",
+   "Can brown boxes be printed in full colour?",
+   "What finishes are available on brown packaging?",
+   "Are brown boxes eco-friendly?",
+   "What sizes are available for brown boxes?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:chocolate-boxes-packaging",
+  "url": "/product-category/chocolate-boxes-packaging",
+  "title": "Chocolate Boxes Packaging",
+  "existingQuestions": [
+   "Do chocolate boxes need food-safe liner paper?",
+   "What insert tray options are available for chocolate assortment boxes?",
+   "What is the difference between a folding carton and a rigid box for chocolates?",
+   "Can chocolate boxes handle refrigerated storage and display?",
+   "What finishes are most effective for luxury chocolate packaging?",
+   "Do you produce seasonal chocolate packaging for gift windows?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-bakery-boxes-packaging",
+  "url": "/product-category/custom-bakery-boxes-packaging",
+  "title": "Custom Bakery Boxes Packaging",
+  "existingQuestions": [
+   "Are all your bakery boxes food-safe?",
+   "How do I know if I need a greaseproof coating on my bakery boxes?",
+   "Can bakery boxes have a window in the lid?",
+   "What board weight is right for a whole-cake box?",
+   "Do you produce boxes specifically sized for macarons?",
+   "Can bakery boxes be stored in a refrigerator or cool room?",
+   "What is the most common bakery box format for café and patisserie businesses in Australia?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-beverage-packaging-boxes",
+  "url": "/product-category/custom-beverage-packaging-boxes",
+  "title": "Custom Beverage Packaging Boxes",
+  "existingQuestions": [
+   "What packaging formats work for loose-leaf tea products?",
+   "Can you produce packaging for coffee capsules and pods?",
+   "What print quality is achievable for specialty beverage packaging?",
+   "How do I package a gift set of multiple tea or coffee varieties?",
+   "Does beverage packaging need food-safe specification?",
+   "Can beverage packaging include moisture-resistant specification?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-business-cards-design-and-printing-services",
+  "url": "/product-category/custom-business-cards-design-and-printing-services",
+  "title": "Custom Business Cards Design And Printing Services",
+  "existingQuestions": [
+   "What is the practical difference between 350 gsm and 600 gsm business cards?",
+   "What does a coloured edge business card involve?",
+   "Can business cards be produced in non-standard shapes?",
+   "What is soft-touch lamination on a business card and is it worth the cost?",
+   "Can business cards include QR codes?",
+   "What is the standard turnaround time for business cards in Australia?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-candle-boxes",
+  "url": "/product-category/custom-candle-boxes",
+  "title": "Custom Candle Boxes",
+  "existingQuestions": [
+   "Why does a glass jar candle need a lock-bottom box?",
+   "What board weight is appropriate for a 300 g jar candle?",
+   "Can candle boxes include a foam or card insert to hold the jar?",
+   "Can candle boxes include a window to see the jar through the packaging?",
+   "What finishes are most popular for Australian candle brands?",
+   "Do you produce candle packaging for gift sets with multiple candles?",
+   "What is the minimum order for custom candle boxes?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-candy-boxes-packaging",
+  "url": "/product-category/custom-candy-boxes-packaging",
+  "title": "Custom Candy Boxes Packaging",
+  "existingQuestions": [
+   "Do candy boxes need food-safe specification?",
+   "Can candy boxes include a window to show the confectionery inside?",
+   "Can candy boxes include internal compartments or dividers?",
+   "What is the difference between a retail candy carton and a gift candy box?",
+   "What finishes work for candy packaging at retail?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "category:custom-cardboard-boxes",
+  "url": "/product-category/custom-cardboard-boxes",
+  "title": "Custom Cardboard Boxes",
+  "existingQuestions": [
+   "What does cardboard grade mean and why does it matter?",
+   "What structural formats are available in custom cardboard boxes?",
+   "How do I determine what board weight I need for my product?",
+   "Can cardboard boxes be produced with window panels to show the product?",
+   "What surface finishes are available on custom cardboard boxes?",
+   "What is the lead time for custom cardboard boxes?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-cardboard-trays",
+  "url": "/product-category/custom-cardboard-trays",
+  "title": "Custom Cardboard Trays",
+  "existingQuestions": [
+   "Do you produce food-safe cardboard trays for catering?",
+   "What is the difference between an open tray and a lidded tray?",
+   "How do I specify the right depth for a cardboard tray?",
+   "Can cardboard trays be printed with branded graphics?",
+   "What board weight is used for food service trays?",
+   "Can cardboard trays include a grease-resistant interior coating?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-cbd-boxes-packaging",
+  "url": "/product-category/custom-cbd-boxes-packaging",
+  "title": "Custom CBD Boxes Packaging",
+  "existingQuestions": [
+   "Do CBD packaging boxes need to include child-resistant closures?",
+   "How much panel area is reserved for regulatory compliance text?",
+   "What finishes are most popular for CBD and wellness cartons?",
+   "Can CBD packaging be produced in small quantities?",
+   "Do you produce tincture dropper box packaging?",
+   "What is the production lead time for CBD and wellness packaging?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-christmas-boxes",
+  "url": "/product-category/custom-christmas-boxes",
+  "title": "Custom Christmas Boxes",
+  "existingQuestions": [
+   "How far in advance should Christmas packaging be ordered?",
+   "What finish is most popular for Christmas gift boxes?",
+   "Can Christmas packaging be produced in a range of sizes for different gift tiers?",
+   "What is the minimum order for seasonal Christmas boxes?",
+   "Can Christmas boxes be personalised for individual recipients?",
+   "Do you produce Christmas packaging for confectionery and food brands?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-corrugated-boxes",
+  "url": "/product-category/custom-corrugated-boxes",
+  "title": "Custom Corrugated Boxes",
+  "existingQuestions": [
+   "What is the difference between B flute and C flute corrugated board?",
+   "What is BCT and why does it matter for corrugated boxes?",
+   "What is the difference between flexo printing and litho laminate on corrugated boxes?",
+   "Can corrugated boxes include branded interior printing?",
+   "What is the most cost-effective corrugated format for e-commerce?",
+   "Do corrugated boxes need food-safe specification for food products?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-cosmetic-boxes-packaging",
+  "url": "/product-category/custom-cosmetic-boxes-packaging",
+  "title": "Custom Cosmetic Boxes Packaging",
+  "existingQuestions": [
+   "What board is typically used for cosmetic cartons?",
+   "Can you Pantone-match our brand colour for cosmetic packaging?",
+   "What surface finish is most popular for premium cosmetic boxes in Australia?",
+   "Do you produce packaging for both skincare and colour cosmetics?",
+   "What is the smallest cosmetic box you produce?",
+   "Can cosmetic boxes include a window to show the product?",
+   "Do you produce eco-friendly cosmetic packaging?",
+   "What is the lead time for cosmetic packaging?"
+  ],
+  "need": 4
+ },
+ {
+  "key": "category:custom-display-packaging-boxes",
+  "url": "/product-category/custom-display-packaging-boxes",
+  "title": "Custom Display Packaging Boxes",
+  "existingQuestions": [
+   "What is the difference between a PDQ tray and a floor display?",
+   "How many product units does a counter display typically hold?",
+   "Can display packaging be produced to a retail buyer's specification?",
+   "What board is used for floor display stands?",
+   "Can display packaging convert from shipper to display unit?",
+   "What print quality is achievable on corrugated floor display panels?",
+   "Do you produce display packaging for supermarket planogram formats?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-food-packaging-boxes",
+  "url": "/product-category/custom-food-packaging-boxes",
+  "title": "Custom Food Packaging Boxes",
+  "existingQuestions": [
+   "Do all food packaging boxes require food-safe specification?",
+   "How do I know if I need a greaseproof coating on my food box?",
+   "Can food packaging include mandatory food labelling information in the design?",
+   "What is the most requested food box format for Australian hospitality businesses?",
+   "Are food packaging inks compliant with Australian food contact standards?",
+   "Do you supply food packaging to QSR and restaurant chain accounts?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-gift-packaging-boxes",
+  "url": "/product-category/custom-gift-packaging-boxes",
+  "title": "Custom Gift Packaging Boxes",
+  "existingQuestions": [
+   "When should I choose a rigid box over a folding carton for gift packaging?",
+   "Can gift boxes include ribbon pulls, tissue inserts, and magnetic closures?",
+   "What finish is most requested for premium gift boxes in Australia?",
+   "Can gift boxes be personalised for corporate gifting programmes?",
+   "Do you produce gift boxes in non-standard sizes and shapes?",
+   "How far in advance should gift packaging be ordered?",
+   "What interior options are available for gift boxes?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-kraft-boxes-packaging",
+  "url": "/product-category/custom-kraft-boxes-packaging",
+  "title": "Custom Kraft Boxes Packaging",
+  "existingQuestions": [
+   "What is the difference between unbleached and bleached kraft board?",
+   "Can kraft boxes be printed in full colour?",
+   "Are kraft boxes food-safe for packaging food products?",
+   "Does moisture affect kraft packaging?",
+   "Can kraft boxes have spot UV or foil stamping?",
+   "Are kraft boxes FSC-certified?",
+   "What structural formats are available in kraft?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-match-boxes",
+  "url": "/product-category/custom-match-boxes",
+  "title": "Custom Match Boxes",
+  "existingQuestions": [
+   "What dimensional tolerances are maintained between the tray and sleeve?",
+   "Do you supply safety strike strips for functional match boxes?",
+   "What are standard sizes for branded match boxes in Australian hospitality?",
+   "Can match boxes be produced as decorative items without being filled with matches?",
+   "What print finishes are most effective on match box sleeves?",
+   "Can the inside of the match box tray be printed?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-pillow-boxes-packaging",
+  "url": "/product-category/custom-pillow-boxes-packaging",
+  "title": "Custom Pillow Boxes Packaging",
+  "existingQuestions": [
+   "What is the smallest pillow box you can produce?",
+   "Can pillow boxes hold heavier items like small candles or soaps?",
+   "Can pillow boxes include a window cutout?",
+   "What is the difference between a pillow box and a standard tuck-end carton?",
+   "How are pillow boxes assembled at the packing stage?",
+   "Can pillow boxes be printed in spot colours for exact brand matching?",
+   "What closure types are available beyond the standard curved flap?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-pizza-boxes-packaging",
+  "url": "/product-category/custom-pizza-boxes-packaging",
+  "title": "Custom Pizza Boxes Packaging",
+  "existingQuestions": [
+   "What corrugated flute is used in standard pizza boxes?",
+   "Why does the inside of a pizza box base need grease resistance?",
+   "Can pizza boxes be branded with full-colour logo printing?",
+   "What pizza box sizes do you produce for the Australian market?",
+   "Do pizza boxes need venting for steam release?",
+   "What is the minimum order for custom branded pizza boxes?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-presentation-folders",
+  "url": "/product-category/custom-presentation-folders",
+  "title": "Custom Presentation Folders",
+  "existingQuestions": [
+   "What is the difference between a single-pocket and double-pocket presentation folder?",
+   "Can presentation folders include a business card slot?",
+   "What board weight is used for presentation folders?",
+   "What is soft-touch finish on a folder and is it appropriate for corporate use?",
+   "Can presentation folder interiors be printed?",
+   "How are embossed logos produced on presentation folders?",
+   "What is the lead time for custom presentation folders?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-product-boxes-packaging",
+  "url": "/product-category/custom-product-boxes-packaging",
+  "title": "Custom Product Boxes Packaging",
+  "existingQuestions": [
+   "How do I decide which packaging format is best for my product?",
+   "What is the difference between SBS cardboard and kraft board for product packaging?",
+   "Can product packaging be designed for both retail shelf and e-commerce dispatch?",
+   "What structural formats are available for product packaging?",
+   "Can product boxes include a window panel to show the product?",
+   "What finishing options work best for premium product packaging?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-retail-boxes-packaging",
+  "url": "/product-category/custom-retail-boxes-packaging",
+  "title": "Custom Retail Boxes Packaging",
+  "existingQuestions": [
+   "What board weight is standard for retail cartons?",
+   "Can retail packaging be produced to supermarket or pharmacy planogram specifications?",
+   "How does Pantone colour matching work for retail packaging?",
+   "Can retail packaging include a hanger hole for peg-hook display?",
+   "How do I ensure colour consistency across multiple print runs of retail packaging?",
+   "What is the standard lead time for retail packaging?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:custom-rigid-boxes-packaging",
+  "url": "/product-category/custom-rigid-boxes-packaging",
+  "title": "Custom Rigid Boxes Packaging",
+  "existingQuestions": [
+   "What greyboard thickness is right for my product?",
+   "What is the difference between a magnetic closure rigid box and a standard two-piece rigid box?",
+   "What wrap paper options are available for the exterior?",
+   "Can rigid boxes include custom interior lining?",
+   "Are rigid boxes available without magnetic closures?",
+   "What is the production lead time for rigid boxes?",
+   "Do rigid boxes flat-pack for storage?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-soap-boxes-packaging",
+  "url": "/product-category/custom-soap-boxes-packaging",
+  "title": "Custom Soap Boxes Packaging",
+  "existingQuestions": [
+   "What board weight is appropriate for my soap bar packaging?",
+   "Can soap boxes have a window cutout to show the bar?",
+   "What is the difference between a tuck-end box and a belly band for soap?",
+   "Can soap packaging be produced in kraft for a natural look?",
+   "What finishes work on soap box packaging?",
+   "Can soap boxes be designed for a 3-bar gift set?",
+   "What is the minimum order for custom soap boxes?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:custom-stickers-and-lablels",
+  "url": "/product-category/custom-stickers-and-lablels",
+  "title": "Custom Stickers And Labels",
+  "existingQuestions": [
+   "What substrate should I choose for outdoor sticker applications?",
+   "What is the difference between permanent and removable adhesive?",
+   "Can custom stickers and labels be supplied on rolls for automated labelling machines?",
+   "How long do printed vinyl stickers last outdoors in Australian conditions?",
+   "Do product labels need food-safe specification?",
+   "Can stickers be produced in custom die-cut shapes?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "category:pharmaceutical-packaging",
+  "url": "/product-category/pharmaceutical-packaging",
+  "title": "Pharmaceutical Packaging",
+  "existingQuestions": [
+   "Do your pharmaceutical cartons comply with TGA requirements?",
+   "How is panel layout managed for compliance information?",
+   "What tamper-evidence options are available for medicine packaging?",
+   "Do you offer child-resistant pharmaceutical packaging?",
+   "Can pharmaceutical cartons include serialisation panels?",
+   "What material certifications apply to pharmaceutical cartons?",
+   "How is confidentiality managed for pharmaceutical packaging orders?"
+  ],
+  "need": 5
+ },
+ {
+  "key": "category:popcorn-boxes-packaging",
+  "url": "/product-category/popcorn-boxes-packaging",
+  "title": "Popcorn Boxes Packaging",
+  "existingQuestions": [
+   "Why do popcorn boxes need a grease-resistant interior coating?",
+   "What sizes are standard for food service popcorn containers?",
+   "Can popcorn boxes be printed in full colour with my branding?",
+   "Do you produce popcorn packaging for specialty retail and gourmet channels?",
+   "Can popcorn containers include a reclosable top?",
+   "What is the minimum quantity for custom branded popcorn containers?"
+  ],
+  "need": 6
+ },
+ {
+  "key": "blog:custom-bakery-and-food-box-packaging-guide",
+  "url": "/blog/custom-bakery-and-food-box-packaging-guide",
+  "title": "Custom Bakery & Food Box Packaging: A Complete Guide",
+  "existingQuestions": [
+   "What makes food packaging food-safe?",
+   "Should bakery boxes have windows?",
+   "How do I keep food from getting damaged in delivery?",
+   "Can food boxes be fully branded?",
+   "What material is best for greasy foods?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:custom-candle-box-packaging-guide",
+  "url": "/blog/custom-candle-box-packaging-guide",
+  "title": "Custom Candle Box Packaging: A Practical Guide",
+  "existingQuestions": [
+   "How do I protect candles in shipping?",
+   "What box style is best for candle gifts?",
+   "Should candle boxes have windows?",
+   "What details should candle packaging include?",
+   "Can candle boxes be eco-friendly?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:custom-cosmetic-packaging-that-builds-brand-trust",
+  "url": "/blog/custom-cosmetic-packaging-that-builds-brand-trust",
+  "title": "Custom Cosmetic Packaging That Builds Brand Trust",
+  "existingQuestions": [
+   "What packaging finish looks most premium for cosmetics?",
+   "Do cosmetic boxes need inserts?",
+   "What information should cosmetic packaging include?",
+   "How does packaging build trust in beauty?",
+   "Should all my cosmetic products use the same packaging style?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:custom-retail-and-display-packaging-that-sells",
+  "url": "/blog/custom-retail-and-display-packaging-that-sells",
+  "title": "Custom Retail & Display Packaging That Sells",
+  "existingQuestions": [
+   "What makes retail packaging stand out on a shelf?",
+   "What is a display box?",
+   "Do display boxes increase sales?",
+   "How should retail packaging handle branding?",
+   "Why does consistency matter in retail packaging?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:custom-rigid-boxes-the-premium-packaging-guide",
+  "url": "/blog/custom-rigid-boxes-the-premium-packaging-guide",
+  "title": "Custom Rigid Boxes: The Premium Packaging Guide",
+  "existingQuestions": [
+   "Why are rigid boxes more expensive?",
+   "What products suit rigid boxes?",
+   "Do rigid boxes need inserts?",
+   "What closure styles are available for rigid boxes?",
+   "Are rigid boxes worth it for a small brand?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:custom-soap-box-packaging-guide",
+  "url": "/blog/custom-soap-box-packaging-guide",
+  "title": "Custom Soap Box Packaging: Design & Practical Guide",
+  "existingQuestions": [
+   "What packaging is best for handmade soap?",
+   "Should soap boxes have a window?",
+   "What information should soap packaging include?",
+   "Is kraft good for soap packaging?",
+   "Can soap packaging be eco-friendly?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:eco-friendly-custom-packaging-for-australian-brands",
+  "url": "/blog/eco-friendly-custom-packaging-for-australian-brands",
+  "title": "Eco-Friendly Packaging for Australian Brands",
+  "existingQuestions": [
+   "Does sustainable packaging cost more?",
+   "What makes packaging genuinely recyclable?",
+   "Is kraft packaging recyclable in Australia?",
+   "Can eco-friendly packaging still look premium?",
+   "What is the easiest first step to greener packaging?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:how-to-choose-the-right-custom-box-material",
+  "url": "/blog/how-to-choose-the-right-custom-box-material",
+  "title": "How to Choose the Right Custom Box Material",
+  "existingQuestions": [
+   "What is the most durable custom box material?",
+   "Is kraft packaging eco-friendly?",
+   "Which material feels most premium?",
+   "Can corrugated boxes be printed and branded?",
+   "How do I decide between kraft and rigid?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:kraft-vs-white-custom-boxes",
+  "url": "/blog/kraft-vs-white-custom-boxes",
+  "title": "Kraft vs White Custom Boxes: Which Is Right for Your Brand?",
+  "existingQuestions": [
+   "Is kraft or white packaging more premium?",
+   "Does white packaging show dirt more than kraft?",
+   "Which is better for colourful printing?",
+   "Is kraft always cheaper than white?",
+   "Can I use both kraft and white across my range?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "blog:packaging-finishes-foil-emboss-and-spot-uv",
+  "url": "/blog/packaging-finishes-foil-emboss-and-spot-uv",
+  "title": "Packaging Finishes: Foil, Emboss & Spot UV Explained",
+  "existingQuestions": [
+   "Which packaging finish gives the biggest impact for the cost?",
+   "What is the difference between embossing and debossing?",
+   "What is spot UV?",
+   "Can premium finishes be used on kraft or recycled board?",
+   "How many finishes should I use on one box?"
+  ],
+  "need": 7
+ },
+ {
+  "key": "page:about",
+  "url": "/about",
+  "title": "About ZEE Custom Boxes AU",
+  "existingQuestions": [],
+  "need": 10
+ },
+ {
+  "key": "page:contact",
+  "url": "/contact",
+  "title": "Contact",
+  "existingQuestions": [],
+  "need": 10
+ },
+ {
+  "key": "page:products",
+  "url": "/products",
+  "title": "All products",
+  "existingQuestions": [],
+  "need": 10
+ },
+ {
+  "key": "page:locations",
+  "url": "/locations",
+  "title": "Locations we deliver to",
+  "existingQuestions": [],
+  "need": 10
+ },
+ {
+  "key": "page:request-quote",
+  "url": "/request-quote",
+  "title": "Request a quote",
+  "existingQuestions": [],
+  "need": 10
+ },
+ {
+  "key": "page:blog",
+  "url": "/blog",
+  "title": "Packaging guides (blog index)",
+  "existingQuestions": [],
+  "need": 10
+ }
+]

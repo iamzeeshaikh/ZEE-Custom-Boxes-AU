@@ -1,4 +1,5 @@
 ---
+import PageFaqs from '../../components/PageFaqs.astro';
 import Layout from '../../layouts/Layout.astro';
 import { SITE, CTA } from '../../config/site';
 import locations from '../../data/locations';
@@ -102,6 +103,7 @@ const breadcrumbSchema = {
   </div>
 </section>
 
+<PageFaqs pageKey="locations" heading="Questions About Delivery Across Australia" />
 </Layout>
 
 <style>

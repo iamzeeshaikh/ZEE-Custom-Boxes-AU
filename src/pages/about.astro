@@ -1,4 +1,5 @@
 ---
+import PageFaqs from '../components/PageFaqs.astro';
 import Layout from '../layouts/Layout.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import { SITE } from '../config/site';
@@ -140,6 +141,7 @@ const aboutSchema = {
 
   <QuoteForm dark={true} />
 
+<PageFaqs pageKey="about" heading="Questions About ZEE Custom Boxes AU" />
 </Layout>
 
 <style>

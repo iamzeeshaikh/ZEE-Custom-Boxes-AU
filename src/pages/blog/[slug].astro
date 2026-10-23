@@ -1,12 +1,15 @@
 ---
 import Layout from '../../layouts/Layout.astro';
 import { blogPosts, getBlogPost } from '../../data/blogPosts';
+import extraFaqs from '../../data/extra-faqs.json';
 
 export function getStaticPaths() {
   return blogPosts.map((post) => ({ params: { slug: post.slug }, props: { post } }));
 }
 
 const { post } = Astro.props;
+// Extra questions from src/data/extra-faqs.json are appended to the post's own.
+const faq = [...post.faq, ...((extraFaqs as Record<string, { q: string; a: string }[]>)[`blog:${post.slug}`] ?? [])];
 const url = `https://zeecustomboxes.com.au/blog/${post.slug}`;
 const related = post.related.map((s) => getBlogPost(s)).filter(Boolean);
 const dateFmt = new Intl.DateTimeFormat('en-AU', { year: 'numeric', month: 'long', day: 'numeric' });
@@ -26,7 +29,7 @@ const schema = [
   {
     "@context": "https://schema.org",
     "@type": "FAQPage",
-    mainEntity: post.faq.map((f) => ({
+    mainEntity: faq.map((f) => ({
       "@type": "Question",
       name: f.q,
       acceptedAnswer: { "@type": "Answer", text: f.a },
@@ -60,7 +63,7 @@ const schema = [
 
       <div class="blog-section">
         <h2>Frequently asked questions</h2>
-        {post.faq.map((f) => (
+        {faq.map((f) => (
           <div class="blog-faq">
             <h3>{f.q}</h3>
             <p>{f.a}</p>

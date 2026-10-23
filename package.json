@@ -9,7 +9,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "prebuild": "node scripts/check-product-copy.mjs && node scripts/check-product-dupes.mjs && node scripts/check-location-copy.mjs && COPY_DIR=src/data/location-copy node scripts/check-product-dupes.mjs && node scripts/check-extra-faqs.mjs",
+    "verify": "node scripts/check-boilerplate.mjs"
   },
   "dependencies": {
     "astro": "^6.3.3",

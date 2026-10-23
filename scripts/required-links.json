@@ -1,0 +1,1490 @@
+{
+ "custom-address-labels": [
+  "/product/custom-bumper-stickers",
+  "/product/custom-apparel-labels"
+ ],
+ "custom-apparel-labels": [
+  "/product/custom-bumper-stickers",
+  "/product/custom-address-labels"
+ ],
+ "custom-bumper-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-candle-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-car-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-clear-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-clothing-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-corporate-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-die-cut-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-embroidered-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-garment-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-holographic-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-logo-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-name-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-vehicle-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-vinyl-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-wall-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-waterproof-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-window-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-birthday-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-chapstick-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-foil-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-food-labels-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-honey-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-ig-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-ink-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-jar-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-labels-stickers-for-packaging": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-letter-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-lip-balm-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-qr-code-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-reflective-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-single-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-transparent-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-truck-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-wedding-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-windshield-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-circle-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-helmet-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-laptop-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-oil-change-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-photo-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-product-labels-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-roll-labels-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-round-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-shipping-labels-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-transfer-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-water-bottle-labels-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "large-custom-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "small-custom-stickers-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-3d-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-adhesive-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-business-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-canning-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-cup-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-cut-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-daycare-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-eggshell-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-embossed-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-floor-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-glitter-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-graffiti-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-hot-sauce-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-metallic-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-outdoor-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-oval-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-paper-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-price-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-soap-labels": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-square-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-tamper-proof-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-thank-you-stickers": [
+  "/product/custom-apparel-labels",
+  "/product/custom-address-labels"
+ ],
+ "custom-branded-cardboard-boxes": [
+  "/product/custom-cardboard-candle-boxes",
+  "/product/custom-cardboard-boxes-for-bottles"
+ ],
+ "custom-cardboard-boxes-for-bottles": [
+  "/product/custom-cardboard-candle-boxes",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-cardboard-gable-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "black-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-decorative-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "small-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "white-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "mini-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-ornament-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "colored-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "double-wall-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-foldable-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-single-wall-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-2x2x2-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-4x4-cardboard-boxes-in-au": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-luxury-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-paper-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-presentation-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-sandwich-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "fancy-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "hexagon-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "triple-wall-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "blank-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-box-inserts": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-box-with-window": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-boxes-with-handle": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-sleeve-packaging": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "empty-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "pink-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "rectangle-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "round-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "lunch-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-snack-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-ring-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-custom-cardboard-pizza-boxes-in-au": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-kraft-pizza-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "corrugated-pizza-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "cardboard-pizza-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "brown-pizza-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "white-pizza-boxes": [
+  "/product/pizza-slice-boxes",
+  "/product/small-pizza-boxes"
+ ],
+ "small-pizza-boxes": [
+  "/product/pizza-slice-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "pizza-slice-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "custom-plain-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "blank-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "flatbread-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "large-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "single-slice-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "pizza-boxes-with-window": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "empty-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "pink-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "8x8-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "round-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "triangle-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "frozen-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "italian-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "party-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "red-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "yellow-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "green-pizza-boxes": [
+  "/product/small-pizza-boxes",
+  "/product/white-pizza-boxes"
+ ],
+ "custom-kraft-soap-boxes-packaging": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "small-brown-boxes": [
+  "/product/plain-brown-boxes",
+  "/product/brown-gift-boxes"
+ ],
+ "order-wholesale-kraft-box-with-window": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-kraft-jewelry-boxes-in-au": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-custom-small-kraft-boxes-in-au": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-custom-brown-kraft-boxes-in-au": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-custom-kraft-gable-boxes-in-au": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-kraft-bakery-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-kraft-cookie-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-kraft-food-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "kraft-cake-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-kraft-paper-boxes-packaging": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-kraft-cardboard-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "mini-kraft-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "black-kraft-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "kraft-round-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "kraft-take-out-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "brown-gift-boxes": [
+  "/product/plain-brown-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "plain-brown-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "brown-cake-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "brown-food-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "brown-bakery-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "brown-paper-boxes": [
+  "/product/brown-gift-boxes",
+  "/product/small-brown-boxes"
+ ],
+ "custom-toy-boxes-packaging": [
+  "/product/custom-electronic-packaging-boxes",
+  "/product/custom-business-card-boxes"
+ ],
+ "custom-electronic-packaging-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-sock-packaging-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-hexagon-boxes-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-sleeve-boxes-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-shirt-boxes-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "retail-product-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-1-2-price-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-auto-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-mystery-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-holographic-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-pet-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-cigar-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-dispenser-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "five-panel-hanger-boxes": [
+  "/product/blank-product-boxes",
+  "/product/retail-product-packaging"
+ ],
+ "magnetic-closure-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-metalized-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "phone-case-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-playing-card-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-tuck-end-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "custom-texture-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "spray-bottle-packaging": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "order-custom-cream-boxes-packaging-wholesale": [
+  "/product/custom-bath-bomb-boxes",
+  "/product/order-luxury-custom-perfume-boxes-packaging"
+ ],
+ "order-luxury-custom-perfume-boxes-packaging": [
+  "/product/custom-bath-bomb-boxes",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-bath-bomb-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-lipstick-boxes-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-lip-gloss-boxes-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-luxury-eyelash-packaging-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-lip-balm-boxes-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-hair-extension-boxes-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-lotion-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-essential-oil-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-beard-oil-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-cardboard-cosmetic-packaging": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "small-cosmetic-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "eco-friendly-cosmetic-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-luxury-cosmetic-packaging": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "cosmetic-gift-box": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "white-cosmetic-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "black-cosmetic-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "cosmetic-paper-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-beauty-product-packaging": [
+  "/product/five-panel-hanger-boxes",
+  "/product/retail-product-packaging"
+ ],
+ "6x9-presentation-folders": [
+  "/product/blank-presentation-folders",
+  "/product/9x12-presentation-folders"
+ ],
+ "9x12-presentation-folders": [
+  "/product/blank-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "blank-presentation-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-business-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-certificate-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-company-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-document-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-embossed-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-file-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-folders-with-pockets": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-paper-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-photo-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-portfolio-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-real-estate-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-tax-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "custom-two-pocket-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "legal-size-presentation-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "luxury-presentation-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "small-presentation-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "tri-fold-presentation-folders": [
+  "/product/9x12-presentation-folders",
+  "/product/6x9-presentation-folders"
+ ],
+ "corrugated-cardboard-boxes-packaging": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-kraft-corrugated-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "black-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-mailer-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "white-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "4x4x4-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "brown-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "colored-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-bakery-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-cake-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-display-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-gift-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-paper-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-tray-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "triple-wall-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "small-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "pink-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "double-wall-corrugated-boxes": [
+  "/product/order-kraft-corrugated-boxes",
+  "/product/corrugated-cardboard-boxes-packaging"
+ ],
+ "corrugated-cardboard-trays": [
+  "/product/cardboard-lunch-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "custom-burger-packaging-boxes": [
+  "/product/custom-cone-sleeves",
+  "/product/custom-macaron-boxes-packaging"
+ ],
+ "custom-macaron-boxes-packaging": [
+  "/product/custom-cone-sleeves",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-cone-sleeves": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-hot-dog-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-pasta-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-french-fry-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-cardboard-food-boxes-packaging": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cardboard-burger-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-frozen-food-packaging": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "fast-food-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "small-food-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "black-food-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-white-food-packaging": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-blue-food-packaging": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "custom-fried-chicken-packaging": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "paper-food-boxes": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "christmas-cardboard-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "christmas-candy-boxes": [
+  "/product/christmas-food-boxes",
+  "/product/christmas-cookie-boxes"
+ ],
+ "christmas-cookie-boxes": [
+  "/product/christmas-food-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-food-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-snack-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "small-christmas-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-boxes-with-lids": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-eve-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-favor-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-gift-bags": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-gift-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-paper-bags": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-present-boxes": [
+  "/product/christmas-cookie-boxes",
+  "/product/christmas-candy-boxes"
+ ],
+ "christmas-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "christmas-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "cardboard-food-trays": [
+  "/product/cardboard-lunch-trays",
+  "/product/corrugated-cardboard-trays"
+ ],
+ "cardboard-lunch-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-paper-serving-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-cake-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "small-cardboard-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-paper-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "large-cardboard-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-baking-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-gift-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-hot-dog-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-snack-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-cookie-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "white-cardboard-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cardboard-burger-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "custom-small-rigid-boxes": [
+  "/product/rigid-gift-boxes",
+  "/product/custom-luxury-rigid-boxes-packaging"
+ ],
+ "custom-luxury-rigid-boxes-packaging": [
+  "/product/rigid-gift-boxes",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "rigid-gift-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "rigid-setup-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "rigid-candy-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "rigid-boxes-with-lids": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "white-rigid-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "magnetic-rigid-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "two-piece-rigid-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "rigid-drawer-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "black-rigid-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "foldable-rigid-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "luxury-chocolate-gift-boxes": [
+  "/product/christmas-chocolate-boxes",
+  "/product/holiday-chocolate-gift-boxes"
+ ],
+ "holiday-chocolate-gift-boxes": [
+  "/product/christmas-chocolate-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "dark-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "small-chocolate-gift-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "chocolate-bar-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "mini-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "white-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "truffle-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "chocolate-snack-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "chocolate-candy-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "4-piece-chocolate-boxes": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "hot-chocolate-bomb-packaging": [
+  "/product/holiday-chocolate-gift-boxes",
+  "/product/luxury-chocolate-gift-boxes"
+ ],
+ "custom-scarf-gift-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-ribbon-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-flower-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-cardboard-gift-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-advertising-packaging": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-holiday-packaging": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-necklace-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-promotional-packaging": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-earring-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-thanksgiving-packaging": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "mini-popcorn-boxes": [
+  "/product/paper-popcorn-boxes",
+  "/product/pink-popcorn-boxes"
+ ],
+ "pink-popcorn-boxes": [
+  "/product/paper-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "paper-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "large-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "white-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "black-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "halloween-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "decorative-popcorn-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "popcorn-tray-boxes": [
+  "/product/pink-popcorn-boxes",
+  "/product/mini-popcorn-boxes"
+ ],
+ "custom-soap-gift-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "cardboard-soap-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "black-soap-boxes": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-white-soap-boxes": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "eco-friendly-soap-packaging": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "luxury-soap-packaging": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "soap-bar-packaging": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "soap-boxes-with-window": [
+  "/product/custom-soap-gift-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "custom-biscotti-boxes": [
+  "/product/custom-window-cake-boxes",
+  "/product/custom-pastry-boxes-packaging"
+ ],
+ "custom-pastry-boxes-packaging": [
+  "/product/custom-window-cake-boxes",
+  "/product/custom-biscotti-boxes"
+ ],
+ "custom-window-cake-boxes": [
+  "/product/custom-pastry-boxes-packaging",
+  "/product/custom-biscotti-boxes"
+ ],
+ "custom-bagel-boxes": [
+  "/product/custom-pastry-boxes-packaging",
+  "/product/custom-biscotti-boxes"
+ ],
+ "order-cardboard-bakery-boxes-in-au": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "order-cardboard-cake-boxes-in-au": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-counter-display-boxes": [
+  "/product/custom-cardboard-display-boxes"
+ ],
+ "custom-cardboard-display-boxes": [
+  "/product/custom-counter-display-boxes"
+ ],
+ "cardboard-display-trays": [
+  "/product/corrugated-cardboard-trays",
+  "/product/cardboard-food-trays"
+ ],
+ "cosmetic-display-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "product-display-boxes": [
+  "/product/five-panel-hanger-boxes",
+  "/product/retail-product-packaging"
+ ],
+ "custom-business-card-boxes": [
+  "/product/custom-electronic-packaging-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "double-sided-business-cards": [
+  "/product/vertical-business-cards",
+  "/product/best-real-estate-agent-business-cards"
+ ],
+ "best-real-estate-agent-business-cards": [
+  "/product/vertical-business-cards",
+  "/product/double-sided-business-cards"
+ ],
+ "vertical-business-cards": [
+  "/product/best-real-estate-agent-business-cards",
+  "/product/double-sided-business-cards"
+ ],
+ "custom-black-business-cards": [
+  "/product/best-real-estate-agent-business-cards",
+  "/product/double-sided-business-cards"
+ ],
+ "custom-postal-boxes": [
+  "/product/custom-business-card-boxes",
+  "/product/custom-toy-boxes-packaging"
+ ],
+ "order-kraft-mailer-boxes-in-au": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "order-kraft-shipping-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "cardboard-postal-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "cosmetic-shipping-boxes": [
+  "/product/order-luxury-custom-perfume-boxes-packaging",
+  "/product/order-custom-cream-boxes-packaging-wholesale"
+ ],
+ "custom-gift-pillow-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-soap-gift-boxes"
+ ],
+ "custom-kraft-pillow-boxes": [
+  "/product/custom-gift-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "paper-pillow-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-gift-pillow-boxes"
+ ],
+ "cardboard-pillow-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-gift-pillow-boxes"
+ ],
+ "custom-small-match-boxes": [
+  "/product/custom-white-match-boxes",
+  "/product/custom-empty-match-boxes"
+ ],
+ "custom-empty-match-boxes": [
+  "/product/custom-white-match-boxes",
+  "/product/custom-small-match-boxes"
+ ],
+ "custom-white-match-boxes": [
+  "/product/custom-empty-match-boxes",
+  "/product/custom-small-match-boxes"
+ ],
+ "medicine-packaging": [
+  "/product/custom-lab-boxes",
+  "/product/custom-pill-boxes-packaging"
+ ],
+ "custom-pill-boxes-packaging": [
+  "/product/custom-lab-boxes",
+  "/product/medicine-packaging"
+ ],
+ "custom-lab-boxes": [
+  "/product/custom-pill-boxes-packaging",
+  "/product/medicine-packaging"
+ ],
+ "custom-cardboard-candle-boxes": [
+  "/product/custom-cardboard-boxes-for-bottles",
+  "/product/custom-branded-cardboard-boxes"
+ ],
+ "custom-kraft-candle-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "rigid-candle-boxes": [
+  "/product/custom-luxury-rigid-boxes-packaging",
+  "/product/custom-small-rigid-boxes"
+ ],
+ "cbd-vape-pen-packaging": [
+  "/product/custom-tincture-boxes-packaging",
+  "/product/custom-cbd-oil-packaging"
+ ],
+ "custom-cbd-oil-packaging": [
+  "/product/custom-tincture-boxes-packaging",
+  "/product/cbd-vape-pen-packaging"
+ ],
+ "custom-tincture-boxes-packaging": [
+  "/product/custom-cbd-oil-packaging",
+  "/product/cbd-vape-pen-packaging"
+ ],
+ "custom-coffee-packaging-boxes": [
+  "/product/custom-tea-boxes-packaging"
+ ],
+ "custom-tea-boxes-packaging": [
+  "/product/custom-coffee-packaging-boxes"
+ ],
+ "custom-gummy-packaging": [
+  "/product/custom-macaron-boxes-packaging",
+  "/product/custom-burger-packaging-boxes"
+ ],
+ "kraft-candy-boxes": [
+  "/product/custom-kraft-pillow-boxes",
+  "/product/custom-kraft-soap-boxes-packaging"
+ ],
+ "blank-product-boxes": [
+  "/product/five-panel-hanger-boxes",
+  "/product/retail-product-packaging"
+ ]
+}
