@@ -44,7 +44,8 @@ const quoteSchema = {
     <div class="container">
       <div class="quote-page-inner">
         <div class="quote-page-form-wrap">
-          <form class="quote-form-full" name="quote-request" method="POST" data-netlify="true" action="/thank-you">
+          <form class="quote-form-full" name="quote-request" method="POST" action="/thank-you" data-email-form="Request Quote Page">
+            <div class="form-error-msg" style="display:none;background:#fef2f2;color:#dc2626;padding:0.75rem 1rem;border-radius:6px;font-size:0.875rem;margin-bottom:0.75rem;"></div>
             <input type="hidden" name="form-name" value="quote-request" />
 
             <div class="form-section-title">Contact Information</div>
