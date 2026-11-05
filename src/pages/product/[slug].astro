@@ -173,7 +173,7 @@ const productSchema = {
           ))}
         </div>
 
-        <h1 class="product-title">{product.name}</h1>
+        <h1 class="product-title">{product.h1 || product.name}</h1>
 
         <!-- Rating row -->
         <div class="product-rating-row">
@@ -580,8 +580,8 @@ const productSchema = {
   <div class="container">
 
     <div class="cfg-header reveal">
-      <div class="section-label">Interactive Configurator</div>
-      <h2>Customize Your {product.name}</h2>
+      <div class="section-label">Build your order</div>
+      <h2>Design Your {/^custom\b/i.test(product.name) ? product.name : `Custom ${product.name}`}</h2>
       <div class="gold-divider"></div>
       <p>Choose your packaging options below and receive a live price estimate with your selections.</p>
     </div>
