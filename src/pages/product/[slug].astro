@@ -22,9 +22,32 @@ function catSlug(name: string): string {
   return name.toLowerCase().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-').replace(/-+/g, '-').trim();
 }
 
-const related = products
-  .filter(p => p.slug !== product.slug && p.categories.some((c: string) => product.categories.includes(c)))
-  .slice(0, 4);
+// Related products are this product's neighbours in its primary category
+// (two before, two after, wrapping round), so every product gets links from
+// its siblings. Taking the first four of the category instead gave a handful
+// of products hundreds of links and left most of the catalogue with two.
+const relatedPool = (() => {
+  const main = product.primaryCategory || product.categories[0];
+  const same = products.filter(p => (p.primaryCategory || p.categories[0]) === main);
+  return same.length > 1 ? same : products.filter(p => p.categories.some((c: string) => product.categories.includes(c)));
+})();
+const related = (() => {
+  const i = relatedPool.findIndex(p => p.slug === product.slug);
+  const n = relatedPool.length;
+  const picks: typeof products = [];
+  for (const off of [1, -1, 2, -2, 3, -3]) {
+    if (picks.length === 4 || n < 2) break;
+    const p = relatedPool[(((i + off) % n) + n) % n];
+    if (p.slug !== product.slug && !picks.some(x => x.slug === p.slug)) picks.push(p);
+  }
+  if (picks.length < 4) {
+    for (const p of products) {
+      if (picks.length === 4) break;
+      if (p.slug !== product.slug && !picks.some(x => x.slug === p.slug) && p.categories.some((c: string) => product.categories.includes(c))) picks.push(p);
+    }
+  }
+  return picks;
+})();
 
 const primaryCat = product.primaryCategory || product.categories[0];
 const primaryCatSlug = primaryCat ? catSlug(primaryCat) : '';
