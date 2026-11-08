@@ -9,6 +9,8 @@ const SITE_URL = 'https://zeecustomboxes.com.au';
 // a fixed date instead of new Date() stops every URL's lastmod resetting on each
 // build, which Google learns to distrust.
 const TODAY = '2026-10-23';
+// Product pages changed on 2026-11-08 (related products now spread across each category).
+const PRODUCTS_UPDATED = '2026-11-08';
 
 function url(path: string, priority: string, freq: string, lastmod = TODAY): string {
   return `
@@ -42,7 +44,7 @@ export const GET: APIRoute = () => {
   );
 
   const productPages = products.map(p =>
-    url(`/product/${p.slug}`, '0.8', 'monthly')
+    url(`/product/${p.slug}`, '0.8', 'monthly', PRODUCTS_UPDATED)
   );
 
   const blogPages = blogPosts.map(p =>
