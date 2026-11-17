@@ -174,6 +174,18 @@ export default async function handler(req, res) {
 
   const formName = cleanHeader(data._formName).slice(0, 120) || 'Website Enquiry';
 
+  // Every form on the site sends its own name plus required fields. A request
+  // with no form name, or with nothing filled in except an email address, was
+  // posted straight to this endpoint by a script. It still reaches the team
+  // (never drop an enquiry) but is labelled, and gets no auto-reply, so the
+  // endpoint cannot be used to send mail to addresses that never asked for it.
+  const hasFormName = typeof data._formName === 'string' && data._formName.trim() !== '';
+  const hasOtherField = Object.entries(data).some(([key, value]) =>
+    !key.startsWith('_') && key.toLowerCase() !== 'email' &&
+    typeof value === 'string' && value.trim() !== '');
+  const possibleSpam = !hasFormName || !hasOtherField;
+  const spamTag = possibleSpam ? '[Possible spam] ' : '';
+
   // Sending as the authenticated mailbox keeps the DKIM signature aligned with
   // the From domain, so Gmail stops appending "via <other domain>".
   const fromName = cleanHeader(process.env.SMTP_FROM_NAME || 'ZEE Custom Boxes AU');
@@ -193,13 +205,13 @@ export default async function handler(req, res) {
       from,
       to: buildRecipients(),
       replyTo,
-      subject: `New ${formName} — ZEE Custom Boxes AU`,
+      subject: `${spamTag}New ${formName} — ZEE Custom Boxes AU`,
       html: buildEmailHtml(formName, data, attachments, refused),
       attachments,
     });
 
     // Send auto-reply to customer if they provided one valid email
-    if (customerEmail && customerEmail !== fromEmail) {
+    if (customerEmail && customerEmail !== fromEmail && !possibleSpam) {
       const customerName = esc(cleanHeader(data.firstName || data.name).slice(0, 80) || 'there');
       await transporter.sendMail({
         from,
