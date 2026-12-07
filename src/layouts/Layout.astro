@@ -113,27 +113,25 @@ const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
     />
   )}
 
-  <!-- Zendesk Chat — loaded after first interaction so it never competes with LCP -->
+  <!-- Live chat — loaded after first interaction so it never competes with LCP -->
   <script type="text/javascript">
     (function () {
       var loaded = false;
-      function loadZopim() {
+      function loadChat() {
         if (loaded) return;
         loaded = true;
-        window.$zopim||(function(d,s){var z=$zopim=function(c){
-        z._.push(c)},$=z.s=
-        d.createElement(s),e=d.getElementsByTagName(s)[0];z.set=function(o){z.set.
-        _.push(o)};z._=[];z.set._=[];$.async=!0;$.setAttribute('charset','utf-8');
-        $.src='https://v2.zopim.com/?4h3lbyJihoT1mCOqDA0VoQOaVQE9qTOP';z.t=+new Date;$.
-        type='text/javascript';e.parentNode.insertBefore($,e)})(document,'script');
+        var s = document.createElement('script');
+        s.async = true;
+        s.src = 'https://app.wizpack.work/widget.js?siteId=zeecustomboxes-comau';
+        (document.body || document.documentElement).appendChild(s);
       }
       var events = ['pointerdown', 'keydown', 'touchstart', 'scroll'];
       events.forEach(function (evt) {
-        window.addEventListener(evt, loadZopim, { once: true, passive: true });
+        window.addEventListener(evt, loadChat, { once: true, passive: true });
       });
       // Fallback for visitors who never interact
       window.addEventListener('load', function () {
-        setTimeout(loadZopim, 6000);
+        setTimeout(loadChat, 6000);
       });
     })();
   </script>
