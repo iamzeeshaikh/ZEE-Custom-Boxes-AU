@@ -240,8 +240,13 @@ const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
       flex-direction: column;
       align-items: flex-start;
       gap: 12px;
+      /* The wrapper is a fixed column as wide as the closed (invisible) popup, so it
+         swallowed taps on whatever sat under it (form fields on phones). Taps pass
+         through the wrapper; the button and the open popup still take them. */
+      pointer-events: none;
     }
     #wa-btn {
+      pointer-events: auto;
       width: 58px;
       height: 58px;
       border-radius: 50%;
