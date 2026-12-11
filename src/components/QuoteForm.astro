@@ -2,16 +2,24 @@
 interface Props {
   productName?: string;
   dark?: boolean;
+  /** Form card only (no heading column, no section padding), for use inside
+      another section such as the homepage hero. Same form, same handler. */
+  bare?: boolean;
+  /** Prefix for field ids so two forms can share a page. */
+  idPrefix?: string;
+  sectionId?: string;
+  formTitle?: string;
 }
 
-const { productName, dark = false } = Astro.props;
+const { productName, dark = false, bare = false, idPrefix = '', sectionId = 'request-quote', formTitle } = Astro.props;
+const Wrap = bare ? 'div' : 'section';
 import { SITE } from '../config/site';
 ---
 
-<section class={`quote-section ${dark ? 'quote-dark' : 'quote-light'}`} id="request-quote">
-  <div class="container">
-    <div class="quote-inner">
-      <div class="quote-content">
+<Wrap class={bare ? 'quote-bare' : `quote-section ${dark ? 'quote-dark' : 'quote-light'}`} id={sectionId}>
+  <div class={bare ? 'quote-bare-in' : 'container'}>
+    <div class={bare ? 'quote-bare-in' : 'quote-inner'}>
+      {!bare && <div class="quote-content">
         <div class="section-label">Get Started Today</div>
         <h2>{productName ? `Quote for ${productName}` : 'Request Your Free Quote'}</h2>
         <div class="gold-divider gold-divider-left"></div>
@@ -38,53 +46,54 @@ import { SITE } from '../config/site';
           <p>Prefer to call? We're here to help.</p>
           <a href={`tel:${SITE.phone}`} class="btn btn-outline">{SITE.phone}</a>
         </div>
-      </div>
+      </div>}
 
       <div class="quote-form-wrap">
+        {bare && formTitle && <p class="quote-bare-title">{formTitle}</p>}
         <form class="quote-form" data-email-form="Quote Request">
           {productName && <input type="hidden" name="product" value={productName} />}
           <div class="form-error-msg" style="display:none;background:#fef2f2;color:#dc2626;padding:0.75rem 1rem;border-radius:6px;font-size:0.875rem;margin-bottom:0.5rem;"></div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="first-name">First Name *</label>
-              <input type="text" id="first-name" name="firstName" required placeholder="John" />
+              <label for={`${idPrefix}first-name`}>First Name *</label>
+              <input type="text" id={`${idPrefix}first-name`} name="firstName" required placeholder="John" />
             </div>
             <div class="form-group">
-              <label for="last-name">Last Name *</label>
-              <input type="text" id="last-name" name="lastName" required placeholder="Smith" />
+              <label for={`${idPrefix}last-name`}>Last Name *</label>
+              <input type="text" id={`${idPrefix}last-name`} name="lastName" required placeholder="Smith" />
             </div>
           </div>
 
           <div class="form-group">
-            <label for="email">Email Address *</label>
-            <input type="email" id="email" name="email" required placeholder="john@company.com" />
+            <label for={`${idPrefix}email`}>Email Address *</label>
+            <input type="email" id={`${idPrefix}email`} name="email" required placeholder="john@company.com" />
           </div>
 
           <div class="form-group">
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" placeholder="+61 4XX XXX XXX" />
+            <label for={`${idPrefix}phone`}>Phone Number</label>
+            <input type="tel" id={`${idPrefix}phone`} name="phone" placeholder="+61 4XX XXX XXX" />
           </div>
 
           <div class="form-group">
-            <label for="product-type">Product / Packaging Type *</label>
-            <input type="text" id="product-type" name="productType" required placeholder={productName || 'e.g. Custom Cosmetic Boxes'} value={productName || ''} />
+            <label for={`${idPrefix}product-type`}>Product / Packaging Type *</label>
+            <input type="text" id={`${idPrefix}product-type`} name="productType" required placeholder={productName || 'e.g. Custom Cosmetic Boxes'} value={productName || ''} />
           </div>
 
           <div class="form-row">
             <div class="form-group">
-              <label for="quantity">Estimated Quantity</label>
-              <input type="text" id="quantity" name="quantity" placeholder="e.g. 500 units" />
+              <label for={`${idPrefix}quantity`}>Estimated Quantity</label>
+              <input type="text" id={`${idPrefix}quantity`} name="quantity" placeholder="e.g. 500 units" />
             </div>
             <div class="form-group">
-              <label for="size">Size / Dimensions</label>
-              <input type="text" id="size" name="size" placeholder="e.g. 10x5x5 cm" />
+              <label for={`${idPrefix}size`}>Size / Dimensions</label>
+              <input type="text" id={`${idPrefix}size`} name="size" placeholder="e.g. 10x5x5 cm" />
             </div>
           </div>
 
           <div class="form-group">
-            <label for="message">Additional Requirements</label>
-            <textarea id="message" name="message" rows="4" placeholder="Describe your packaging needs, materials, printing requirements, timeline..."></textarea>
+            <label for={`${idPrefix}message`}>Additional Requirements</label>
+            <textarea id={`${idPrefix}message`} name="message" rows="4" placeholder="Describe your packaging needs, materials, printing requirements, timeline..."></textarea>
           </div>
 
           <button type="submit" class="btn btn-primary btn-lg form-submit">
@@ -96,7 +105,7 @@ import { SITE } from '../config/site';
       </div>
     </div>
   </div>
-</section>
+</Wrap>
 
 <style>
 .quote-section {

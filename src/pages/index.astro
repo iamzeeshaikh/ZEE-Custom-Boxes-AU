@@ -17,8 +17,6 @@ const topCategories = categories.slice(0, 12).map(cat => ({
   thumb: imgThumb(productMap[cat.products[0]]?.images?.[0]),
 }));
 
-const heroImages = products.filter(p => p.images.length > 0).slice(0, 3).map(p => imgFull(p.images[0]));
-
 const trustItems = [
   'Free Design Service', 'No Minimum Order', '7–14 Day Turnaround',
   'Australia-Wide Delivery', 'Premium Materials', '24hr Quote Response',
@@ -48,32 +46,68 @@ const homeSchema = {
   "priceRange": "$$"
 };
 
+const homeFaqs = [
+  { q: "What is the minimum order quantity for custom boxes?", a: "We have no minimum order quantity at ZEE Custom Boxes AU. You can order as few or as many units as your business needs, making us perfect for startups and established brands alike." },
+  { q: "Is the design service really free?", a: "Our professional design service is completely free. Our expert designers will create your custom artwork, and you'll receive a 3D digital mockup for approval before we go to print — no design experience needed on your end." },
+  { q: "How long does production take?", a: "Standard production typically takes 7–14 business days after artwork approval. We also offer express production options for urgent orders — contact us for details and pricing." },
+  { q: "Do you ship across Australia?", a: "We deliver to all states and territories across Australia, including NSW, VIC, QLD, WA, SA, TAS, ACT, and NT. Fast, safe delivery is guaranteed to every location." },
+  { q: "What materials do you use?", a: "We offer premium cardboard, kraft paper, rigid board, and corrugated cardboard. Finishing options include gloss lamination, matte lamination, spot UV, foil stamping, soft-touch coating, and embossing or debossing." },
+  { q: "Can I see a sample before ordering?", a: "We provide digital 3D mockups before production so you can review every detail. Physical printed samples can also be arranged — contact our team for availability and pricing." },
+  { q: "Do you offer eco-friendly packaging?", a: "We offer sustainable packaging options including recycled cardboard, FSC-certified kraft paper, and soy-based inks. Ask our team about our eco-friendly range when requesting a quote." },
+  { q: "What types of custom boxes can you produce?", a: "We produce over 373 types of custom packaging including cosmetic boxes, food boxes, gift boxes, retail boxes, mailer boxes, tuck-end boxes, rigid boxes, sleeve boxes, display boxes, and much more. If you have something specific in mind, contact us — we'll make it happen." },
+  { q: "How do I get a quote?", a: "Simply fill out our free quote form with your packaging type, quantity, dimensions, and any design requirements. Our team will respond with a detailed quote within 24 business hours. There is no obligation and the quote is completely free." },
+  { q: "Can you print my logo and branding on the boxes?", a: "All of our packaging is fully custom-printed with your logo, brand colours, artwork, and any other design elements you require. You supply the brief — our designers handle the rest at no extra charge." },
+  { q: "Do you offer wholesale pricing?", a: "We offer competitive wholesale pricing with volume discounts on every order. The larger your order, the better the per-unit price. Contact us to discuss ongoing wholesale or bulk supply arrangements for your business." },
+  { q: "What if I'm not happy with my order?", a: "Customer satisfaction is our top priority. If there is a quality issue or your order does not match the approved artwork, we will reprint or refund — no hassle. Contact our team within 7 days of receiving your order and we will make it right." },
+  { q: "Which box style is best for products sent by courier?", a: "Corrugated mailer boxes are the safest choice for anything that travels on its own through the courier network. The fluted layer absorbs knocks that would crush a folding carton. Light, non-fragile items can ship in an E-flute mailer; heavy or breakable products need a thicker flute or an insert. A printed retail carton can still be used inside a plain outer box." },
+  { q: "How do I measure my product for a custom box?", a: "Measure the product itself at its widest points and give us length, width and height in millimetres, in that order. Include lids, pumps and handles. We allow the clearance needed for the board and for any insert or tissue. If you are replacing an existing box that fits well, send its internal dimensions instead." },
+  { q: "What artwork files do you accept?", a: "Send AI, PDF or EPS files, or a TIFF at 300 DPI, with 3 mm bleed and fonts converted to outlines. If you only have a logo, a photo or a sketch, send that; our designers will build print-ready artwork from it free of charge and show you a proof before anything is printed." },
+  { q: "Can you match my brand's exact colours?", a: "Printing is CMYK with Pantone matching available. Give us the Pantone reference for each brand colour and we match to that reference, not to how the colour looks on a screen. Colours on brown kraft print darker than on white board, so we will flag it on the proof if your palette needs adjusting." },
+  { q: "What is a dieline, and do I have to make one?", a: "A dieline is the flat template of your box showing every cut line, fold and glue flap. You do not have to draw it. We create the dieline to your dimensions and send it with the 3D mockup, so you can see where each piece of artwork lands once the box is folded." },
+  { q: "How long does delivery take to my state after production?", a: "Transit time is added to the 7–14 business days of production. Typical figures are 1–2 business days for Sydney, 1 for Melbourne and Brisbane, 1–2 for Adelaide and Canberra, 1–3 for Western Australia by express courier, 2–3 for Tasmania and 2–4 for the Northern Territory, depending on your location." },
+  { q: "Can I order more than one size or design at the same time?", a: "Multiple sizes and designs can go through together. Each size has its own dieline and proof and is quoted separately. Ranges that share a layout, such as three sizes of the same skincare carton, are set up as a family so the branding stays consistent across them." },
+  { q: "Where is ZEE Custom Boxes AU located?", a: "Our office is at 903/50 Clarence St, Sydney NSW 2000. It is our only office, and orders are delivered by tracked courier to every state and territory. You can reach the team on +61 488 860 926 or by email at info@zeecustomboxes.com.au, and quotes are sent within 24 hours on business days." },
+];
+
+// One array feeds both the visible accordion and the FAQPage schema, so the two cannot drift.
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",
-  "mainEntity": [
-    { "@type": "Question", "name": "What is the minimum order quantity?", "acceptedAnswer": { "@type": "Answer", "text": "We have no minimum order quantity at ZEE Custom Boxes AU. You can order as few or as many units as your business needs, making us perfect for startups and established brands alike." } },
-    { "@type": "Question", "name": "Is the design service really free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! Our professional design service is completely free. Our expert designers will create your custom artwork, and you'll receive a 3D digital mockup for approval before we go to print." } },
-    { "@type": "Question", "name": "How long does production take?", "acceptedAnswer": { "@type": "Answer", "text": "Standard production typically takes 7–14 business days after artwork approval. We also offer express production options for urgent orders." } },
-    { "@type": "Question", "name": "Do you ship across Australia?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we deliver to all states and territories across Australia, including NSW, VIC, QLD, WA, SA, TAS, ACT, and NT." } },
-    { "@type": "Question", "name": "What materials do you use?", "acceptedAnswer": { "@type": "Answer", "text": "We offer premium cardboard, kraft paper, rigid board, and corrugated cardboard. Finishing options include gloss lamination, matte lamination, spot UV, foil stamping, soft-touch coating, and embossing or debossing." } },
-    { "@type": "Question", "name": "Can I see a sample before ordering?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. We provide digital 3D mockups before production. Physical printed samples can also be arranged — contact our team for availability and pricing." } },
-    { "@type": "Question", "name": "Do you offer eco-friendly packaging?", "acceptedAnswer": { "@type": "Answer", "text": "Yes! We offer sustainable packaging options including recycled cardboard, FSC-certified kraft paper, and soy-based inks." } },
-    { "@type": "Question", "name": "What types of custom boxes can you produce?", "acceptedAnswer": { "@type": "Answer", "text": "We produce over 373 types of custom packaging including cosmetic boxes, food boxes, gift boxes, retail boxes, mailer boxes, tuck-end boxes, rigid boxes, sleeve boxes, display boxes, and more." } },
-    { "@type": "Question", "name": "How do I get a quote?", "acceptedAnswer": { "@type": "Answer", "text": "Fill out our free quote form with your packaging type, quantity, dimensions, and design requirements. Our team will respond within 24 business hours with a detailed quote at no obligation." } },
-    { "@type": "Question", "name": "Can you print my logo and branding on the boxes?", "acceptedAnswer": { "@type": "Answer", "text": "Absolutely. All packaging is fully custom-printed with your logo, brand colours, and artwork. Our designers handle the artwork at no extra charge." } },
-    { "@type": "Question", "name": "Do you offer wholesale pricing?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, we offer competitive wholesale pricing with volume discounts on every order. The larger your order, the better the per-unit price." } },
-    { "@type": "Question", "name": "What if I'm not happy with my order?", "acceptedAnswer": { "@type": "Answer", "text": "If there is a quality issue or your order does not match the approved artwork, we will reprint or refund — no hassle. Contact our team within 7 days of receiving your order." } },
-  ]
+  "mainEntity": homeFaqs.map(f => ({
+    "@type": "Question",
+    "name": f.q,
+    "acceptedAnswer": { "@type": "Answer", "text": f.a },
+  })),
 };
+
+const heroPhotos = products.filter(p => p.images.length > 0).slice(0, 3).map(p => ({
+  src: imgThumb(p.images[0]),
+  alt: p.name,
+}));
+
+const heroTicks = [
+  'Free design service with unlimited revisions',
+  'No minimum order quantity',
+  '7–14 business days production after artwork approval',
+  'Tracked delivery to every state and territory',
+];
+
+const deliveryRows = [
+  { state: 'New South Wales', slug: 'custom-packaging-new-south-wales', centres: 'Sydney, Newcastle, Wollongong', transit: 'Sydney 1–2 business days' },
+  { state: 'Victoria', slug: 'custom-packaging-victoria', centres: 'Melbourne, Geelong, Ballarat, Bendigo', transit: 'Melbourne typically 1 business day' },
+  { state: 'Queensland', slug: 'custom-packaging-queensland', centres: 'Brisbane, Gold Coast, Sunshine Coast, Cairns, Townsville', transit: 'Brisbane and Gold Coast 1 business day; Cairns and Townsville 2–3' },
+  { state: 'Western Australia', slug: 'custom-packaging-western-australia', centres: 'Perth', transit: '1–3 business days by express courier' },
+  { state: 'South Australia', slug: 'custom-packaging-south-australia', centres: 'Adelaide', transit: '1–2 business days' },
+  { state: 'Tasmania', slug: 'custom-packaging-tasmania', centres: 'Hobart, Launceston', transit: '2–3 business days' },
+  { state: 'Australian Capital Territory', slug: 'custom-packaging-australian-capital-territory', centres: 'Canberra', transit: '1–2 business days' },
+  { state: 'Northern Territory', slug: 'custom-packaging-northern-territory', centres: 'Darwin, Alice Springs', transit: '2–4 business days, depending on location' },
+];
 ---
 
 <Layout
-  title="Custom Packaging Boxes Australia | ZEE Custom Boxes AU"
-  description="Australia's premium custom packaging supplier. Custom boxes for cosmetics, food, retail and gifts. Free design, wholesale prices — get a free quote today."
+  title="Custom Boxes & Packaging Australia | ZEE Custom Boxes AU"
+  description="Custom boxes and printed packaging made to your size for Australian businesses. Free design, no minimum order and tracked delivery to every state."
   schema={[homeSchema, faqSchema]}
-  preloadImage={heroImages[0]}
-  preloadImageMedia="(min-width: 901px)"
 >
 
   <!-- ===================== HERO ===================== -->
@@ -87,20 +121,28 @@ const faqSchema = {
       <div class="hero-inner">
 
         <div class="hero-content">
-          <div class="hero-eyebrow">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            Australia's Premium Custom Packaging Partner
-          </div>
-          <h1 class="hero-title">
-            Premium Custom Packaging
-            <span class="hero-accent">That Elevates Your Brand</span>
-          </h1>
+          <h1 class="hero-title">Custom Packaging Boxes in Australia</h1>
           <p class="hero-desc">
-            From luxury cosmetic boxes to custom food packaging — ZEE Custom Boxes AU delivers bespoke packaging with <strong>free professional design</strong>, fast turnaround, and competitive wholesale pricing across Australia.
+            ZEE Custom Boxes AU is Australia's premium custom packaging partner. We print custom boxes to your size, board and finish, from luxury cosmetic boxes to custom food packaging, with <strong>free professional design</strong>, fast turnaround, and competitive wholesale pricing across Australia.
           </p>
+          <ul class="hero-ticks">
+            {heroTicks.map(t => (
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                {t}
+              </li>
+            ))}
+          </ul>
+          <div class="hero-photos">
+            {heroPhotos.map(ph => (
+              <div class="hero-photo">
+                <img src={ph.src} alt={ph.alt} width="400" height="400" loading="lazy" decoding="async" />
+              </div>
+            ))}
+          </div>
           <div class="hero-actions">
-            <a href="/request-quote" class="btn btn-primary btn-lg">Get Your Free Quote →</a>
-            <a href="/products" class="btn btn-ghost-white btn-lg">Browse All Products</a>
+            <a href="/products" class="btn btn-ghost-white">Browse All Products</a>
+            <a href={`tel:${SITE.phone}`} class="hero-call">or call <strong>{SITE.phone}</strong></a>
           </div>
           <div class="hero-trust-row">
             <div class="hero-rating">
@@ -116,39 +158,8 @@ const faqSchema = {
           </div>
         </div>
 
-        <div class="hero-visual" aria-hidden="true">
-          <div class="hero-mosaic">
-            <div class="hm-card hm-main">
-              <picture>
-                <source media="(min-width: 901px)" srcset={heroImages[0] || '/images/placeholder.webp'} />
-                <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Custom Packaging Australia" width="255" height="420" fetchpriority="high" decoding="async" />
-              </picture>
-              <div class="hm-tag">Cosmetic Boxes</div>
-            </div>
-            <div class="hm-col-right">
-              <div class="hm-card hm-sm">
-                <picture>
-                  <source media="(min-width: 901px)" srcset={heroImages[1] || '/images/placeholder.webp'} />
-                  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Gift Packaging" width="170" height="200" decoding="async" />
-                </picture>
-                <div class="hm-tag">Gift Boxes</div>
-              </div>
-              <div class="hm-card hm-sm">
-                <picture>
-                  <source media="(min-width: 901px)" srcset={heroImages[2] || '/images/placeholder.webp'} />
-                  <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg'/%3E" alt="Food Packaging" width="170" height="200" decoding="async" />
-                </picture>
-              </div>
-            </div>
-            <div class="hm-float hm-float-design">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              Free Design
-            </div>
-            <div class="hm-float hm-float-ship">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-              AU-Wide Shipping
-            </div>
-          </div>
+        <div class="hero-form">
+          <QuoteForm bare idPrefix="hero-" sectionId="hero-quote" formTitle="Get a Free Custom Quote" />
         </div>
 
       </div>
@@ -173,7 +184,6 @@ const faqSchema = {
   <section class="section section-lg">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label">Our Collections</div>
         <h2>Premium Packaging Categories</h2>
         <div class="gold-divider"></div>
         <p>Explore our extensive range of custom packaging solutions crafted for every industry and occasion.</p>
@@ -196,6 +206,48 @@ const faqSchema = {
 
       <div class="text-center" style="margin-top: 3rem;">
         <a href="/products" class="btn btn-navy btn-lg">View All 373 Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHAT WE MAKE ===================== -->
+  <section class="section home-copy">
+    <div class="container">
+      <div class="home-copy-head">
+        <h2>Custom Boxes Made to Order for Australian Businesses</h2>
+        <div class="gold-divider gold-divider-left"></div>
+        <p>Every box we make starts from your product, not from a stock size. You tell us what goes inside, how it will be sold and how far it has to travel, and we build the carton around that: the board, the style of closure, the print and the finish. The range runs to 373 products across 28 categories, which sounds like a lot until you notice that most orders fall into a handful of families. The short guide below covers each one and what it is good at.</p>
+        <p>If you already know what you need, the <a href="/products" class="copy-link">full range of custom printed boxes</a> is sorted by style, material and industry.</p>
+      </div>
+      <div class="home-copy-grid">
+        <div class="home-copy-block">
+          <h3>Cardboard Boxes and Folding Cartons</h3>
+          <p>The everyday retail carton: tuck-end boxes, sleeves and cartons cut from a single sheet of board, then printed, creased and glued flat. They arrive flat-packed, fold up in seconds and suit light products such as skincare, candles, supplements, tea and small accessories. Most brands start here, because <a href="/product-category/custom-cardboard-boxes" class="copy-link">custom cardboard boxes in any size</a> are economical to print, freight and store, and they take every finish we offer.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Corrugated Shipping and Mailer Boxes</h3>
+          <p>Corrugated board has a fluted layer between two liners, and that wave is what takes the knocks in a courier van. Use it for mailer boxes, shipping cartons, subscription boxes and anything heavy or fragile. E-flute is thin enough to print sharply and fold neatly for a mailer the customer opens at home; B-flute and heavier grades are for stacking and long freight legs. Ask for <a href="/product-category/custom-corrugated-boxes" class="copy-link">corrugated boxes built for shipping</a> when the parcel has to get from Sydney to Perth without an outer carton.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Kraft Boxes</h3>
+          <p>Unbleached kraft board is brown all the way through, with a visible fibre that suits soap, coffee, handmade goods and anything sold on a natural or low-waste story. It prints best with dark, simple artwork: black, or one strong brand colour. Photographs and pale tints lose punch on brown, and we will say so on the proof if your design is affected. Most <a href="/product-category/custom-kraft-boxes-packaging" class="copy-link">kraft boxes with printed branding</a> skip lamination altogether, which keeps the box simple to recycle.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Rigid Boxes</h3>
+          <p>A rigid box is thick greyboard wrapped in printed paper, the kind used for phones, perfume and jewellery. It does not fold flat, so it costs more to make and to freight, and it earns that cost when the box is part of the gift: lift-off lids, magnetic closures and drawer styles with inserts. Choose <a href="/product-category/custom-rigid-boxes-packaging" class="copy-link">rigid boxes for premium products</a> when the customer is likely to keep the packaging.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Display Boxes and Shelf-Ready Packaging</h3>
+          <p>Counter display boxes hold a dozen or so units beside the till and turn the shipping carton into the shelf. They work for lip balms, snack bars, sachets and impulse items, and stockists like them because there is little to assemble. Send us the unit size and how many you want per display; <a href="/product-category/custom-display-packaging-boxes" class="copy-link">counter display boxes for retail</a> are designed around the product count first and the artwork second.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Stickers and Labels</h3>
+          <p>Not everything needs a printed box. A plain kraft carton with a good label is often the right first step for a new product, and labels handle the jars, bottles, pouches and mailer seals that a box cannot. We print roll labels, die-cut stickers, vinyl stickers and product labels. The <a href="/product-category/custom-stickers-and-lablels" class="copy-link">custom stickers and labels range</a> is the largest category on the site, with 72 products.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Trays, Sleeves and Inserts</h3>
+          <p>Cardboard trays carry food, hold products inside a larger box and present sets on a counter. A sleeve slides over a tray, a tub or a plain box, and it is an inexpensive way to brand packaging you already buy. Inserts, cut from board or corrugated, stop bottles and jars touching in transit. If you sell a set, start with <a href="/product-category/custom-cardboard-trays" class="copy-link">custom printed cardboard trays</a> and build the outer box around them.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -232,7 +284,6 @@ const faqSchema = {
   <section class="section bg-light">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label">Popular Products</div>
         <h2>Featured Packaging Solutions</h2>
         <div class="gold-divider"></div>
         <p>Our most popular custom packaging products — trusted by hundreds of Australian businesses.</p>
@@ -250,11 +301,56 @@ const faqSchema = {
     </div>
   </section>
 
+  <!-- ===================== MATERIALS & FINISHES ===================== -->
+  <section class="section home-copy">
+    <div class="container">
+      <div class="home-copy-head">
+        <h2>Board, Print and Finishes: What Each Option Does</h2>
+        <div class="gold-divider gold-divider-left"></div>
+        <p>Four board families cover nearly every job. The right one depends on the weight of the product and on whether the box travels inside an outer carton or on its own.</p>
+      </div>
+      <div class="home-table-wrap">
+        <table class="home-table">
+          <thead>
+            <tr><th>Board</th><th>What it is</th><th>Best for</th><th>Keep in mind</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Cardboard</td><td>Smooth board, cut and folded from one sheet</td><td>Retail cartons for cosmetics, food, candles and pharmaceuticals</td><td>Needs an outer carton for courier freight</td></tr>
+            <tr><td>Kraft</td><td>Unbleached brown board with a natural fibre look</td><td>Soap, coffee, bakery and eco-minded brands</td><td>Colours print darker and flatter than on white board</td></tr>
+            <tr><td>Corrugated</td><td>A fluted layer between two liners; E-flute is thin, B-flute thicker</td><td>Mailers, shipping cartons and heavy goods</td><td>Fine detail prints less sharply on heavier flutes</td></tr>
+            <tr><td>Rigid board</td><td>Dense greyboard wrapped in printed paper</td><td>Gift sets, jewellery, perfume and electronics</td><td>Ships assembled, so freight volume is higher</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="home-copy-head home-copy-mid">
+        <p>Printing is CMYK, with Pantone matching for brand colours that have to be exact. If your logo is a specific Pantone, put the reference in the form and we will match to it, not to a screen. Finishes go on after print, and each does a different job.</p>
+      </div>
+      <div class="home-table-wrap">
+        <table class="home-table">
+          <thead>
+            <tr><th>Finish</th><th>Look and feel</th><th>Where it earns its place</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Gloss lamination</td><td>Shiny film that deepens colour</td><td>Food and retail cartons that are handled often</td></tr>
+            <tr><td>Matte lamination</td><td>Flat, low-glare film</td><td>Skincare, candles and quieter designs</td></tr>
+            <tr><td>Soft-touch coating</td><td>Velvety surface</td><td>Premium cosmetics and gift boxes</td></tr>
+            <tr><td>Spot UV</td><td>Gloss on chosen areas over a matte base</td><td>Logos and patterns meant to catch the light</td></tr>
+            <tr><td>Foil stamping</td><td>Metallic foil pressed into the board</td><td>Logos, borders and gift packaging</td></tr>
+            <tr><td>Embossing or debossing</td><td>Raised or pressed-in detail</td><td>Logos on rigid and heavier board</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="home-copy-head home-copy-mid">
+        <p>One opinion, for what it is worth: pick one special finish and do it well. Foil plus spot UV plus embossing on a small carton usually looks busier, not richer.</p>
+        <p>For lower-impact packaging we offer recycled cardboard, FSC-certified kraft paper and soy-based inks. Leaving the lamination off a kraft carton, or choosing from our <a href="/product-category/brown-boxes-packaging" class="copy-link">plain and printed brown boxes</a>, keeps the pack simple to recycle.</p>
+      </div>
+    </div>
+  </section>
+
   <!-- ===================== WHY ZEE ===================== -->
   <section class="section why-new-section">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label">Why ZEE Custom Boxes AU</div>
         <h2>Everything You Need for Perfect Packaging</h2>
         <div class="gold-divider"></div>
         <p>We go beyond printing boxes — we craft premium packaging experiences that reflect your brand's quality and values.</p>
@@ -309,7 +405,6 @@ const faqSchema = {
   <section class="section bg-light">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label">How It Works</div>
         <h2>Simple 4-Step Process</h2>
         <div class="gold-divider"></div>
         <p>From first contact to your door — we make custom packaging effortless.</p>
@@ -352,8 +447,44 @@ const faqSchema = {
           </div>
         ))}
       </div>
+      <div class="home-steps">
+        <h3>What Happens After You Send the Form</h3>
+        <ol>
+          <li><strong>Send the form or call.</strong> Tell us the product, its size and weight, the quantity you have in mind and any finish you like. A photo of the product beside a ruler is enough if you do not have measurements.</li>
+          <li><strong>Receive your custom quote.</strong> We reply within 24 hours on business days. There is no obligation, and it is normal to ask for two or three quantities to see how the unit price moves.</li>
+          <li><strong>Design and proof.</strong> Our designers set up your artwork free of charge, or build it from your logo and brief. You get a 3D digital mockup and a flat dieline to check.</li>
+          <li><strong>Revise until it is right.</strong> Revisions are unlimited. Check spelling, barcodes, ingredient panels and which way the lid opens; this is the moment to change them.</li>
+          <li><strong>Production.</strong> Once you approve the proof, standard production takes 7–14 business days. Express production is available on request for urgent orders.</li>
+          <li><strong>Tracked delivery.</strong> Your order is packed and sent by tracked courier to your door, anywhere in Australia.</li>
+        </ol>
+      </div>
       <div class="text-center" style="margin-top: 3.5rem;">
         <a href="/request-quote" class="btn btn-primary btn-lg">Start Your Order Today →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== SIZES & QUANTITIES ===================== -->
+  <section class="section home-copy">
+    <div class="container">
+      <div class="home-split">
+        <div>
+          <h2>Sizes, Quantities and Minimum Orders</h2>
+          <div class="gold-divider gold-divider-left"></div>
+          <p>There is no size chart to pick from, because every box is cut to the dimensions you give us. Measure the product, not the old box, and quote internal dimensions as length × width × height in millimetres. Leave two or three millimetres of clearance for a snug retail carton, and more if tissue, an insert or a pump top has to fit.</p>
+          <p>We have no minimum order quantity. A market stallholder can order a short run to test a product and a wholesaler can order in bulk; both get the same design service and the same proof. What does change is the unit price: set-up is shared across the run, so the price per box drops as the quantity rises. If you are unsure how many to order, ask us to quote two or three quantities side by side.</p>
+          <p>Several sizes in one order is common. A skincare range might need three cartons that share one design, and we set them up as a family so the logo sits in the same place on each. Browse <a href="/product-category/custom-product-boxes-packaging" class="copy-link">product boxes sized to your item</a> if you want to see typical styles first.</p>
+        </div>
+        <div class="home-aside">
+          <p class="home-aside-title">What to send for an accurate size</p>
+          <ul>
+            <li>The product's length, width and height at its widest points, lids and pumps included</li>
+            <li>Its weight, which decides the board thickness</li>
+            <li>Whether it ships on its own or inside an outer carton</li>
+            <li>How many units go in each box, and whether they need an insert</li>
+            <li>Any limit set by a shelf, a display stand or a courier satchel</li>
+          </ul>
+        </div>
       </div>
     </div>
   </section>
@@ -362,7 +493,6 @@ const faqSchema = {
   <section class="section">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label">Industries We Serve</div>
         <h2>Custom Packaging for Every Industry</h2>
         <div class="gold-divider"></div>
         <p>We partner with businesses across every sector in Australia to create packaging that wins customers.</p>
@@ -385,6 +515,78 @@ const faqSchema = {
           </a>
         ))}
       </div>
+      <div class="home-copy-grid home-copy-grid-2 ind-copy">
+        <div class="home-copy-block">
+          <h3>Cosmetics, Skincare and Soap</h3>
+          <p>Beauty packaging is judged at arm's length and then in the hand. Cartons for serums, creams and perfumes need accurate colour, small type that stays legible on an ingredient list, and a finish that does not scuff in a handbag. Soap is different. It carries oil and scent, so uncoated kraft and <a href="/product-category/custom-soap-boxes-packaging" class="copy-link">printed soap boxes and sleeves</a> with a cut-out window let the customer see and smell the bar on the shelf.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Food, Bakery and Takeaway</h3>
+          <p>Food boxes have a job before they have a look. Grease, steam and chilled storage all attack board, so tell us what the food is and how long it sits in the box. Pastries need a grease-resistant surface, cakes need height and a lid that lifts clear of the icing, and pizza needs corrugated board that copes with steam. Our <a href="/product-category/custom-bakery-boxes-packaging" class="copy-link">bakery boxes with window lids</a> are a good example; say so if the board touches the food directly and we will quote food-safe stock.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Online Stores and Subscription Boxes</h3>
+          <p>For an online order the mailer is the shop window. It has to survive the courier network, stay within a sensible parcel size to keep postage down, and open cleanly. Print inside the lid if the outside needs to stay plain. <a href="/product/order-kraft-mailer-boxes-in-au" class="copy-link">Kraft mailer boxes for online orders</a> are the usual starting point; add an insert if the contents rattle.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Gifts, Confectionery and Seasonal Runs</h3>
+          <p>Gift packaging sells the contents before anyone sees them. Chocolates need inserts or dividers, and hampers and corporate gifts suit rigid boxes with a lift-off lid. For favours, jewellery and small accessories, <a href="/product-category/custom-pillow-boxes-packaging" class="copy-link">pillow boxes for small gifts</a> are quick to fill and travel flat until you need them. Order seasonal designs early, because proofs and production take their usual time in the busy months too.</p>
+        </div>
+        <div class="home-copy-block">
+          <h3>Candles, Wellness and Pharmaceuticals</h3>
+          <p>Candle boxes protect glass and keep fragrance in, so a snug fit and an insert matter more than decoration. Wellness and pharmaceutical cartons carry a lot of small regulated text: dosage, batch, expiry and warnings. Give us the panel copy early and we will lay it out at a readable size before the brand artwork goes around it.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== DELIVERY BY STATE ===================== -->
+  <section class="section home-copy bg-light">
+    <div class="container">
+      <div class="home-copy-head">
+        <h2>Delivery Across Australia, State by State</h2>
+        <div class="gold-divider gold-divider-left"></div>
+        <p>We deliver to every state and territory by tracked courier. Production takes the same 7–14 business days wherever you are; what changes is the transit time after dispatch. The figures below are typical ones, and remote postcodes can take longer.</p>
+      </div>
+      <div class="home-table-wrap">
+        <table class="home-table">
+          <thead>
+            <tr><th>State or territory</th><th>Main centres</th><th>Typical transit after dispatch</th></tr>
+          </thead>
+          <tbody>
+            {deliveryRows.map(r => (
+              <tr><td><a href={`/${r.slug}`}>{r.state}</a></td><td>{r.centres}</td><td>{r.transit}</td></tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div class="home-copy-head home-copy-mid">
+        <p>Our office is at 903/50 Clarence St, Sydney, and it is our only one, so quotes, design and support come from the same team whichever state you order from. Flat-packed cartons travel well. Rigid boxes ship assembled and take more space, which is worth knowing if you are in Perth, Darwin or regional Queensland, where freight is a bigger share of the job. Tell us your deadline when you ask for a quote and we will work back from it. You can also read the <a href="/locations" class="copy-link">delivery details for each Australian city</a> we send to.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== ARTWORK HELP ===================== -->
+  <section class="section home-copy">
+    <div class="container">
+      <div class="home-split">
+        <div>
+          <h2>Artwork Help and the Free Design Service</h2>
+          <div class="gold-divider gold-divider-left"></div>
+          <p>You do not need a designer to order from us. If you have finished artwork, we check it and place it on the dieline. If you have a logo and a rough idea, our designers build the layout for you at no charge, with unlimited revisions. Either way, nothing is printed until you approve a 3D digital mockup and a flat dieline.</p>
+          <p>The mistakes we catch most often are small ones: text sitting too close to a fold, a barcode placed over a glue flap, a photo pulled from a website at screen resolution. A dieline shows every panel, fold and flap laid flat, so read it the way the box will be assembled and check which panel faces the customer. For more on choosing board and finishes, see the <a href="/blog" class="copy-link">packaging guides on our blog</a>.</p>
+        </div>
+        <div class="home-aside">
+          <p class="home-aside-title">If you are supplying files</p>
+          <ul>
+            <li>AI, PDF or EPS files, or a TIFF at 300 DPI</li>
+            <li>3 mm bleed on every edge that is cut</li>
+            <li>Fonts converted to outlines</li>
+            <li>Pantone references for any colour that must match exactly</li>
+            <li>Barcodes supplied as vector artwork at full size</li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -392,7 +594,6 @@ const faqSchema = {
   <section class="testimonials-new">
     <div class="container">
       <div class="section-header reveal">
-        <div class="section-label testi-label">What Our Clients Say</div>
         <h2 class="testi-heading">Trusted by Australian Businesses</h2>
         <div class="gold-divider"></div>
       </div>
@@ -451,26 +652,12 @@ const faqSchema = {
   <section class="section bg-light">
     <div class="container container-sm">
       <div class="section-header reveal">
-        <div class="section-label">FAQ</div>
         <h2>Frequently Asked Questions</h2>
         <div class="gold-divider"></div>
-        <p>Have a question? Chances are we've answered it below. If not, <a href="/contact" class="faq-contact-link">contact us</a>.</p>
+        <p>Have a question? Chances are we've answered it below. If not, <a href="/contact" class="faq-contact-link">ask our packaging team directly</a>.</p>
       </div>
       <div class="faq-list">
-        {[
-          { q: "What is the minimum order quantity?", a: "We have no minimum order quantity at ZEE Custom Boxes AU. You can order as few or as many units as your business needs, making us perfect for startups and established brands alike." },
-          { q: "Is the design service really free?", a: "Yes! Our professional design service is completely free. Our expert designers will create your custom artwork, and you'll receive a 3D digital mockup for approval before we go to print — no design experience needed on your end." },
-          { q: "How long does production take?", a: "Standard production typically takes 7–14 business days after artwork approval. We also offer express production options for urgent orders — contact us for details and pricing." },
-          { q: "Do you ship across Australia?", a: "Yes, we deliver to all states and territories across Australia, including NSW, VIC, QLD, WA, SA, TAS, ACT, and NT. Fast, safe delivery is guaranteed to every location." },
-          { q: "What materials do you use?", a: "We offer premium cardboard, kraft paper, rigid board, and corrugated cardboard. Finishing options include gloss lamination, matte lamination, spot UV, foil stamping, soft-touch coating, and embossing or debossing." },
-          { q: "Can I see a sample before ordering?", a: "Absolutely. We provide digital 3D mockups before production so you can review every detail. Physical printed samples can also be arranged — contact our team for availability and pricing." },
-          { q: "Do you offer eco-friendly packaging?", a: "Yes! We offer sustainable packaging options including recycled cardboard, FSC-certified kraft paper, and soy-based inks. Ask our team about our eco-friendly range when requesting a quote." },
-          { q: "What types of custom boxes can you produce?", a: "We produce over 373 types of custom packaging including cosmetic boxes, food boxes, gift boxes, retail boxes, mailer boxes, tuck-end boxes, rigid boxes, sleeve boxes, display boxes, and much more. If you have something specific in mind, contact us — we'll make it happen." },
-          { q: "How do I get a quote?", a: "Simply fill out our free quote form with your packaging type, quantity, dimensions, and any design requirements. Our team will respond with a detailed quote within 24 business hours. There is no obligation and the quote is completely free." },
-          { q: "Can you print my logo and branding on the boxes?", a: "Absolutely. All of our packaging is fully custom-printed with your logo, brand colours, artwork, and any other design elements you require. You supply the brief — our designers handle the rest at no extra charge." },
-          { q: "Do you offer wholesale pricing?", a: "Yes, we offer competitive wholesale pricing with volume discounts on every order. The larger your order, the better the per-unit price. Contact us to discuss ongoing wholesale or bulk supply arrangements for your business." },
-          { q: "What if I'm not happy with my order?", a: "Customer satisfaction is our top priority. If there is a quality issue or your order does not match the approved artwork, we will reprint or refund — no hassle. Contact our team within 7 days of receiving your order and we will make it right." },
-        ].map(faq => (
+        {homeFaqs.map(faq => (
           <div class="faq-item reveal">
             <button class="faq-question">{faq.q}<div class="faq-icon">+</div></button>
             <div class="faq-answer"><p>{faq.a}</p></div>
@@ -517,7 +704,7 @@ const faqSchema = {
 .hero {
   position: relative;
   background: linear-gradient(135deg, var(--color-navy-dark) 0%, var(--color-navy) 60%, #1e4976 100%);
-  padding: 7rem 0 6rem;
+  padding: 4rem 0 4rem;
   overflow: hidden;
 }
 
@@ -557,54 +744,28 @@ const faqSchema = {
 
 .hero-inner {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 4rem;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 3.5rem;
   align-items: center;
   position: relative;
   z-index: 1;
 }
 
-.hero-eyebrow {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.5rem;
-  background: rgba(201,168,76,0.15);
-  border: 1px solid rgba(201,168,76,0.3);
-  color: var(--color-gold-light);
-  font-size: 0.75rem;
-  font-weight: 700;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
-  padding: 0.45rem 1rem 0.45rem 0.75rem;
-  border-radius: 100px;
-  margin-bottom: 1.5rem;
-}
-
-.hero-eyebrow svg {
-  color: var(--color-gold);
-  flex-shrink: 0;
-}
-
 .hero-title {
-  font-size: clamp(2.2rem, 4.5vw, 3.75rem);
+  font-size: clamp(2rem, 3.6vw, 3.1rem);
   color: #fff;
-  line-height: 1.1;
-  margin-bottom: 1.5rem;
+  line-height: 1.12;
+  margin-bottom: 1.1rem;
+  text-wrap: balance;
   font-weight: 700;
-}
-
-.hero-accent {
-  display: block;
-  color: var(--color-gold);
-  font-size: 0.9em;
 }
 
 .hero-desc {
   font-size: 1.05rem;
   color: rgba(255,255,255,0.72);
-  margin-bottom: 2.25rem;
-  max-width: 510px;
-  line-height: 1.8;
+  margin-bottom: 1.5rem;
+  max-width: 560px;
+  line-height: 1.7;
 }
 
 .hero-desc strong {
@@ -614,9 +775,9 @@ const faqSchema = {
 
 .hero-actions {
   display: flex;
-  gap: 1rem;
+  gap: 1.25rem;
   flex-wrap: wrap;
-  margin-bottom: 2.75rem;
+  margin-bottom: 1.75rem;
 }
 
 .btn-ghost-white {
@@ -691,99 +852,233 @@ const faqSchema = {
   border-radius: 100px;
 }
 
-/* Hero Mosaic */
-.hero-visual {
-  display: flex;
-  justify-content: center;
-  align-items: center;
+/* Hero ticks, photos, form */
+.hero-ticks {
+  list-style: none;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 0.55rem 1.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
 }
 
-.hero-mosaic {
-  position: relative;
+.hero-ticks li {
   display: flex;
-  gap: 0.875rem;
-  width: 440px;
-  height: 420px;
+  align-items: flex-start;
+  gap: 0.55rem;
+  color: rgba(255,255,255,0.88);
+  font-size: 0.92rem;
+  line-height: 1.45;
 }
 
-.hm-card {
-  border-radius: var(--radius-md);
-  overflow: hidden;
-  position: relative;
-  box-shadow: 0 16px 48px rgba(0,0,0,0.45);
+.hero-ticks svg {
+  color: var(--color-gold);
   flex-shrink: 0;
+  margin-top: 0.2rem;
 }
 
-.hm-card picture { display: block; width: 100%; height: 100%; }
+.hero-photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  max-width: 520px;
+}
 
-.hm-card img {
+.hero-photo {
+  aspect-ratio: 4 / 3;
+  border-radius: var(--radius-sm);
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid rgba(255,255,255,0.18);
+}
+
+.hero-photo img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
 }
 
-.hm-main {
-  width: 58%;
-  border: 2px solid rgba(201,168,76,0.45);
+.hero-call {
+  color: rgba(255,255,255,0.75);
+  font-size: 0.95rem;
+  text-decoration: none;
+  align-self: center;
 }
 
-.hm-col-right {
-  flex: 1;
-  display: flex;
-  flex-direction: column;
-  gap: 0.875rem;
-}
+.hero-call strong { color: #fff; white-space: nowrap; }
+.hero-call:hover strong { color: var(--color-gold-light); }
 
-.hm-sm {
-  flex: 1;
-  border: 2px solid rgba(255,255,255,0.15);
-}
+.hero-form { min-width: 0; }
 
-.hm-tag {
-  position: absolute;
-  bottom: 0.75rem;
-  left: 0.75rem;
-  background: var(--color-gold);
-  color: var(--color-navy-dark);
-  font-size: 0.62rem;
-  font-weight: 700;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-  padding: 0.25rem 0.65rem;
-  border-radius: 100px;
-}
-
-.hm-float {
-  position: absolute;
-  background: #fff;
-  border-radius: 100px;
-  padding: 0.45rem 0.9rem;
-  display: flex;
-  align-items: center;
-  gap: 0.4rem;
-  font-size: 0.75rem;
+/* The hero uses the shared quote form in its bare variant; tighten it here so
+   the component's own stylesheet stays unchanged for every other page. */
+.hero-form :global(.quote-bare),
+.hero-form :global(.quote-bare-in) { min-width: 0; }
+.hero-form :global(.quote-form-wrap) { padding: 1.5rem 1.6rem 1.4rem; border-radius: var(--radius-md); }
+.hero-form :global(.quote-form) { gap: 0.7rem; }
+.hero-form :global(.form-row) { gap: 0.7rem; }
+.hero-form :global(.form-group) { gap: 0.25rem; }
+.hero-form :global(.form-group label) { font-size: 0.78rem; }
+.hero-form :global(.form-group input),
+.hero-form :global(.form-group textarea) { padding: 0.55rem 0.75rem; font-size: 0.9rem; }
+.hero-form :global(.form-group textarea) { min-height: 64px; }
+.hero-form :global(.form-submit) { margin-top: 0.25rem; }
+.hero-form :global(.quote-bare-title) {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
   font-weight: 700;
   color: var(--color-navy);
-  box-shadow: 0 8px 28px rgba(0,0,0,0.22);
-  white-space: nowrap;
-  z-index: 10;
+  line-height: 1.25;
+  margin: 0 0 0.9rem;
+}
+@media (max-width: 560px) {
+  .hero-form :global(.form-row) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .hero-form :global(.quote-form-wrap) { padding: 1.15rem; }
+  /* 16px stops iOS zooming the page when a field takes focus */
+  .hero-form :global(.form-group input),
+  .hero-form :global(.form-group textarea) { font-size: 16px; }
+}
+@media (max-width: 360px) {
+  .hero-form :global(.form-row) { grid-template-columns: minmax(0, 1fr); }
 }
 
-.hm-float svg {
-  color: var(--color-gold);
-  flex-shrink: 0;
+/* ==============================
+   LONG-FORM COPY SECTIONS
+============================== */
+.home-copy h2 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); margin-bottom: 0.9rem; }
+
+.home-copy p,
+.home-copy li,
+.home-steps p,
+.home-steps li,
+.ind-copy p {
+  color: #374151;
+  font-size: 0.95rem;
+  line-height: 1.7;
 }
 
-.hm-float-design {
-  top: -0.75rem;
-  right: -0.5rem;
+.home-copy-head { max-width: 860px; margin-bottom: 2rem; }
+.home-copy-head p:last-child { margin-bottom: 0; }
+.home-copy-mid { margin-top: 1.75rem; margin-bottom: 1.75rem; }
+.home-copy-mid:last-child { margin-bottom: 0; }
+
+.home-copy-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0 2.5rem;
 }
 
-.hm-float-ship {
-  bottom: 1.25rem;
-  left: -1rem;
+.home-copy-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+.home-copy-block {
+  border-top: 1px solid var(--color-border);
+  padding: 1.4rem 0 0.6rem;
 }
+
+.home-copy-block h3 {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  margin-bottom: 0.5rem;
+}
+
+.ind-copy { margin-top: 3rem; }
+
+.copy-link {
+  color: var(--color-navy);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: var(--color-gold);
+  text-underline-offset: 3px;
+}
+
+.copy-link:hover { color: #8a6d1f; }
+
+.home-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: #fff;
+}
+
+.home-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  min-width: 560px;
+}
+
+.home-table th {
+  background: var(--color-navy);
+  color: #fff;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.7rem 1rem;
+  font-size: 0.82rem;
+}
+
+.home-table td {
+  padding: 0.7rem 1rem;
+  border-top: 1px solid var(--color-border);
+  color: #374151;
+  vertical-align: top;
+}
+
+.home-table tbody tr:nth-child(even) td { background: var(--color-off-white); }
+.home-table td:first-child { font-weight: 600; color: var(--color-navy); white-space: nowrap; }
+.home-table td a { color: var(--color-navy); text-decoration: underline; text-decoration-color: var(--color-gold); text-underline-offset: 3px; }
+
+.home-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: start;
+}
+
+.home-aside {
+  background: var(--color-off-white);
+  border: 1px solid var(--color-border);
+  border-left: 3px solid var(--color-gold);
+  border-radius: var(--radius-sm);
+  padding: 1.5rem 1.6rem;
+}
+
+.bg-light .home-aside { background: #fff; }
+
+.home-aside-title {
+  font-weight: 700;
+  color: var(--color-navy) !important;
+  margin-bottom: 0.75rem;
+}
+
+.home-aside ul { padding-left: 1.1rem; margin: 0; }
+.home-aside li { margin-bottom: 0.5rem; }
+.home-aside li:last-child { margin-bottom: 0; }
+
+.home-steps {
+  max-width: 860px;
+  margin: 3.5rem auto 0;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 2rem 2.25rem;
+}
+
+.home-steps h3 {
+  font-family: var(--font-body);
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.home-steps ol { padding-left: 1.25rem; margin: 0; }
+.home-steps li { margin-bottom: 0.7rem; padding-left: 0.25rem; }
+.home-steps li:last-child { margin-bottom: 0; }
+.home-steps li strong { color: var(--color-navy); }
 
 /* ==============================
    MARQUEE BAR
@@ -1353,6 +1648,7 @@ const faqSchema = {
    RESPONSIVE
 ============================== */
 @media (max-width: 1100px) {
+  .home-copy-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .cat-grid-prem { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .stats-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .stat-block { border-right: none; border-bottom: 1px solid rgba(255,255,255,0.1); }
@@ -1365,14 +1661,24 @@ const faqSchema = {
 
 @media (max-width: 900px) {
   .hero {
-  padding: 5rem 0 4rem;
+  padding: 2.5rem 0 3rem;
   /* The decorative glows are 600px and 400px circles positioned off the edges.
      Without clipping they extend the scrollable area and widen the layout
      viewport on phones. They are aria-hidden decoration, so clipping is safe. */
   overflow: hidden;
 }
-  .hero-inner { grid-template-columns: 1fr; gap: 3rem; }
-  .hero-visual { display: none; }
+  /* One column: heading and intro, then the form, then the supporting points. */
+  .hero-inner { display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .hero-content { display: contents; }
+  .hero-title { order: 1; }
+  .hero-desc { order: 2; max-width: none; }
+  .hero-form { order: 3; margin-bottom: 1.75rem; }
+  .hero-ticks { order: 4; }
+  .hero-actions { order: 5; }
+  .hero-trust-row { order: 6; }
+  .hero-photos { display: none; }
+  .home-copy-grid, .home-copy-grid-2 { grid-template-columns: minmax(0, 1fr); }
+  .home-split { grid-template-columns: minmax(0, 1fr); gap: 2rem; }
   .cat-grid-prem { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .testimonials-grid-new { grid-template-columns: 1fr; }
   .testi-bottom { flex-direction: column; text-align: center; }
@@ -1380,8 +1686,10 @@ const faqSchema = {
 }
 
 @media (max-width: 640px) {
-  .hero { padding: 4rem 0 3rem; }
-  .hero-actions { flex-direction: column; }
+  .hero { padding: 2rem 0 2.5rem; }
+  .hero-ticks { grid-template-columns: minmax(0, 1fr); }
+  .hero-desc { font-size: 0.98rem; }
+  .home-steps { padding: 1.5rem 1.25rem; }
   .hero-trust-row { flex-direction: column; align-items: flex-start; gap: 0.75rem; }
   .hero-trust-sep { display: none; }
   .cat-grid-prem { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.875rem; }
