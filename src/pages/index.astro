@@ -912,6 +912,14 @@ const deliveryRows = [
 
 .hero-form { min-width: 0; }
 
+/* The WhatsApp wrapper is a fixed 270px-wide column that also holds the closed
+   (invisible) popup, so it swallowed taps on whatever sat under it, including
+   the hero form fields on a phone. Let taps through the wrapper; the button
+   and the open popup still take them. */
+:global(#wa-widget) { pointer-events: none; }
+:global(#wa-btn),
+:global(#wa-popup.open) { pointer-events: auto; }
+
 /* The hero uses the shared quote form in its bare variant; tighten it here so
    the component's own stylesheet stays unchanged for every other page. */
 .hero-form :global(.quote-bare),
