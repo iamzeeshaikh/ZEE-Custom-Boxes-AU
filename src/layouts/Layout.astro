@@ -37,9 +37,10 @@ const {
 const canonicalUrl = canonical || Astro.url.href;
 // hreflang: only pages with a verified equivalent on the US and UK sister sites
 // (src/data/hreflang.json, AU path -> { us, gb } paths). Tags only; reciprocal tags are
-// printed on zeecustomboxes.com / .co.uk by their zcb-hreflang mu-plugin.
+// printed on zeecustomboxes.com / .co.uk by their zcb-hreflang mu-plugin. Optional `nz` = path on
+// zeecustomboxes.co.nz (home only, 2026-12-11; the NZ site prints the reciprocal tag).
 const hreflangPath = new URL(canonicalUrl).pathname.replace(/\/$/, '') || '/';
-const hreflangAlt = noIndex ? undefined : (hreflangMap as Record<string, { us: string; gb: string }>)[hreflangPath];
+const hreflangAlt = noIndex ? undefined : (hreflangMap as Record<string, { us: string; gb: string; nz?: string }>)[hreflangPath];
 // Google truncates around 65 characters. Past that the brand suffix costs us the
 // tail of the title, which is the part that differentiates the result — so it is
 // only kept when it fits.
@@ -87,6 +88,7 @@ const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
       <link rel="alternate" hreflang="en-US" href={`https://zeecustomboxes.com${hreflangAlt.us}`} />
       <link rel="alternate" hreflang="en-GB" href={`https://zeecustomboxes.co.uk${hreflangAlt.gb}`} />
       <link rel="alternate" hreflang="x-default" href={`https://zeecustomboxes.com${hreflangAlt.us}`} />
+      {hreflangAlt.nz && <link rel="alternate" hreflang="en-NZ" href={`https://zeecustomboxes.co.nz${hreflangAlt.nz}`} />}
     </>
   )}
 
