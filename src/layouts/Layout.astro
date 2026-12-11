@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import { SITE } from '../config/site';
+import hreflangMap from '../data/hreflang.json';
 
 interface Props {
   title: string;
@@ -34,6 +35,11 @@ const {
 } = Astro.props;
 
 const canonicalUrl = canonical || Astro.url.href;
+// hreflang: only pages with a verified equivalent on the US and UK sister sites
+// (src/data/hreflang.json, AU path -> { us, gb } paths). Tags only; reciprocal tags are
+// printed on zeecustomboxes.com / .co.uk by their zcb-hreflang mu-plugin.
+const hreflangPath = new URL(canonicalUrl).pathname.replace(/\/$/, '') || '/';
+const hreflangAlt = noIndex ? undefined : (hreflangMap as Record<string, { us: string; gb: string }>)[hreflangPath];
 // Google truncates around 65 characters. Past that the brand suffix costs us the
 // tail of the title, which is the part that differentiates the result — so it is
 // only kept when it fits.
@@ -75,6 +81,14 @@ const schemaArr = schema ? (Array.isArray(schema) ? schema : [schema]) : [];
   {noIndex ? <meta name="robots" content="noindex, nofollow" /> : <meta name="robots" content="index, follow" />}
 
   <link rel="canonical" href={canonicalUrl} />
+  {hreflangAlt && (
+    <>
+      <link rel="alternate" hreflang="en-AU" href={canonicalUrl} />
+      <link rel="alternate" hreflang="en-US" href={`https://zeecustomboxes.com${hreflangAlt.us}`} />
+      <link rel="alternate" hreflang="en-GB" href={`https://zeecustomboxes.co.uk${hreflangAlt.gb}`} />
+      <link rel="alternate" hreflang="x-default" href={`https://zeecustomboxes.com${hreflangAlt.us}`} />
+    </>
+  )}
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />

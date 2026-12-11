@@ -118,6 +118,13 @@ const cityPages   = locations.filter(l => l.type === 'city').slice(0, 10);
           <a href="/sitemap.xml">Sitemap</a>
         </div>
       </div>
+      <nav class="footer-countries" aria-label="ZEE Custom Boxes country sites">
+        <span aria-current="true">Australia</span>
+        <span aria-hidden="true">/</span>
+        <a href="https://zeecustomboxes.com/">United States</a>
+        <span aria-hidden="true">/</span>
+        <a href="https://zeecustomboxes.co.uk/">United Kingdom</a>
+      </nav>
     </div>
   </div>
 </footer>
@@ -261,6 +268,27 @@ const cityPages   = locations.filter(l => l.type === 'city').slice(0, 10);
 }
 
 .footer-bottom-links a:hover { color: var(--color-gold); }
+
+.footer-countries {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: rgba(255,255,255,0.4);
+}
+
+.footer-countries [aria-current] { color: rgba(255,255,255,0.75); }
+
+.footer-countries a {
+  color: rgba(255,255,255,0.55);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  transition: color 0.2s;
+}
+
+.footer-countries a:hover { color: var(--color-gold); }
 
 .footer-social {
   display: flex;
