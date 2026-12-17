@@ -46,11 +46,15 @@ const currentPath = Astro.url.pathname;
         <div class="header-contact">
           <a href={`tel:${SITE.phone}`} class="contact-link">
             <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
-            {SITE.phone}
+            {SITE.phone} (Australia)
           </a>
           <a href={`tel:${SITE.phoneUsTel}`} class="contact-link">
             <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
             {SITE.phoneUs} (USA)
+          </a>
+          <a href={`tel:${SITE.phoneUkTel}`} class="contact-link">
+            <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+            {SITE.phoneUk} (UK)
           </a>
           <a href={`mailto:${SITE.email}`} class="contact-link">
             <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg>
@@ -212,10 +216,10 @@ const currentPath = Astro.url.pathname;
 /* Top bar */
 .header-top { background: var(--color-navy-dark); padding: 0.45rem 0; }
 .header-top-inner { display: flex; align-items: center; justify-content: space-between; }
-.header-contact { display: flex; gap: 1.5rem; }
+.header-contact { display: flex; flex-wrap: wrap; gap: 0.15rem 1.5rem; }
 .contact-link {
   display: flex; align-items: center; gap: 0.4rem;
-  color: rgba(255,255,255,0.8); font-size: 0.78rem;
+  color: rgba(255,255,255,0.8); font-size: 0.78rem; white-space: nowrap;
   text-decoration: none; transition: color 0.2s;
 }
 .contact-link:hover { color: var(--color-gold); }
@@ -376,8 +380,12 @@ const currentPath = Astro.url.pathname;
   .cols-9 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .cols-7 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
 }
-@media (max-width: 1080px) {
+/* Three phone numbers plus the email need ~780px of the top bar, so the trust
+   line only fits beside them on wide screens. */
+@media (max-width: 1259px) {
   .header-trust { display: none; }
+}
+@media (max-width: 1080px) {
   .cols-9 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .cols-7 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .cols-5 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
@@ -391,6 +399,8 @@ const currentPath = Astro.url.pathname;
   .nav-link { padding: 0.4rem 0.4rem; font-size: 0.8rem; }
   .btn-quote { padding: 0.5rem 0.75rem; font-size: 0.8rem; }
   .nav-actions { margin-left: 0.35rem; }
+  .header-contact { gap: 0.15rem 0.9rem; }
+  .contact-link { font-size: 0.72rem; }
 }
 
 @media (max-width: 768px) {
